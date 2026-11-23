@@ -281,6 +281,7 @@ window.AI_KITCHEN_FALL_SESSIONS = [
     title: 'Founder, Banavu',
     topic: 'Bring Your Product Ideas to Life using AI Agents',
     topicUrl: 'bring-your-product-ideas-to-life.html',
+    youtubeId: 'Kd-crwrAiuc',
     description: 'Join Viral Parekh as he walks you through his journey of building Banavu Kids Activities Finder App while discussing challenges encountered, lessons learned and best practices to follow while using AI tools. There will also be a workshop where attendees will be able to build a cloud connected App live during the session with AI coding agents.',
     url: 'https://www.linkedin.com/in/viralnparekh/',
     photo: 'speakers/viral-parekh.png',
