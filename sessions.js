@@ -295,9 +295,11 @@ window.AI_KITCHEN_FALL_SESSIONS = [
     studentHost: { name: 'Alex Lee', url: 'https://www.linkedin.com/in/alee23/' },
     name: 'Aria Shi',
     title: 'SCU PhD Student; GTM Lead, AdaL',
-    // Working title and summary based on the proposed workflow; final guest copy pending.
     topic: 'From Data to a Chart and Narrated Video with AI',
-    description: 'Use AdaL Desktop to turn a small dataset into a visualization and a short narrated video, checking calculations and refining the explanation along the way. Full session details coming soon.',
+    topicUrl: 'data-to-chart-and-narrated-video.html',
+    url: 'https://www.linkedin.com/in/aria-ailearning/',
+    photo: 'speakers/aria-shi.jpeg',
+    description: 'Use AdaL Desktop to check a Kaggle dataset, build a chart, and turn it into a short narrated video. Verify the AI’s calculations and refine your explanation for an audience.',
     tools: ['AdaL Desktop'],
     initials: 'AS',
     note: '1:00\u20134:00 p.m. \u00b7 soft finish'
