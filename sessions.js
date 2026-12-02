@@ -261,17 +261,7 @@ window.AI_KITCHEN_FALL_SESSIONS = [
     cancelled: true,
     cancellationStarts: '2026-11-13',
     cancellationTitle: 'No session November 13: canceled due to illness',
-    cancellationNote: 'Unfortunately, illness forced us to cancel for the second week in a row. We hope to reschedule Adam Smith\u2019s session for winter quarter.',
-    studentHost: { name: 'Bridget Hestad', url: 'https://www.linkedin.com/in/bridget-hestad/' },
-    name: 'Adam Smith',
-    title: 'OpenAI \u00b7 CEO, Bear Valley National Ski Patrol',
-    topic: 'Beyond the Prompt: Getting Real Work Done with AI Agents',
-    description: 'See how Adam Smith collaborates with his AI assistant, Kepler, on volunteer leadership, community responsibilities, and home projects, then practice deciding what to delegate, verify, and handle yourself.',
-    topicUrl: 'beyond-the-prompt.html',
-    url: 'https://www.linkedin.com/in/a16h/',
-    photo: 'speakers/adam-smith.jpeg',
-    initials: 'AS',
-    note: '1:00\u20133:00 p.m.'
+    cancellationNote: 'Adam Smith’s session has moved to Friday, January 29, 2027.'
   },
   {
     date: '2026-11-20',
@@ -323,6 +313,20 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
     initials: 'SG',
     note: '1:00\u20133:00 p.m.',
     location: 'Room to be announced \u00b7 Santa Clara University'
+  },
+  {
+    date: '2027-01-29',
+    label: 'Jan 29',
+    name: 'Adam Smith',
+    title: 'OpenAI \u00b7 CEO, Bear Valley National Ski Patrol',
+    topic: 'Beyond the Prompt: Getting Real Work Done with AI Agents',
+    description: 'See how Adam Smith collaborates with his AI assistant, Kepler, on volunteer leadership, community responsibilities, and home projects, then practice deciding what to delegate, verify, and handle yourself.',
+    topicUrl: 'beyond-the-prompt.html',
+    url: 'https://www.linkedin.com/in/a16h/',
+    photo: 'speakers/adam-smith.jpeg',
+    initials: 'AS',
+    location: 'Room to be announced \u00b7 Santa Clara University',
+    note: '1:00\u20133:00 p.m.'
   },
   {
     date: '2027-02-05',
