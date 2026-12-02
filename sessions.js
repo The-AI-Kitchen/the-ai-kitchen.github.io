@@ -244,16 +244,7 @@ window.AI_KITCHEN_FALL_SESSIONS = [
     cancelled: true,
     cancellationStarts: '2026-11-04',
     cancellationTitle: 'No session November 6: canceled due to illness',
-    cancellationNote: 'Bani Malhotra\u2019s session will be rescheduled for winter quarter. We\u2019ll share the new date once it\u2019s confirmed.',
-    studentHost: { name: 'Tripti Agrawal', url: 'https://www.linkedin.com/in/tripti-agrawal/' },
-    name: 'Bani Malhotra',
-    title: 'Founding Head of Product, Peggy',
-    topic: 'Build a Family Travel Agent, No Terminal Required',
-    url: 'https://www.linkedin.com/in/bani-malhotra-07615615/',
-    photo: 'speakers/bani-malhotra.jpeg',
-    initials: 'BM',
-    tools: ['Claude'],
-    note: '1:00\u20134:00 p.m. \u00b7 soft finish'
+    cancellationNote: 'Bani Malhotra’s session has moved to Friday, February 12, 2027.'
   },
   {
     date: '2026-11-13',
@@ -360,8 +351,15 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
   {
     date: '2027-02-12',
     label: 'Feb 12',
-    name: 'Speaker to be announced',
-    tbd: true,
+    name: 'Bani Malhotra',
+    title: 'Founding Head of Product, Peggy',
+    topic: 'Build a Family Travel Agent, No Terminal Required',
+    description: 'Build a family travel agent in Claude on the web. Give it a constraint such as kid-friendly stops, then check whether the itinerary it suggests works for your family.',
+    topicUrl: 'build-a-family-travel-agent.html',
+    url: 'https://www.linkedin.com/in/bani-malhotra-07615615/',
+    photo: 'speakers/bani-malhotra.jpeg',
+    initials: 'BM',
+    tools: ['Claude'],
     note: '1:00\u20133:00 p.m.',
     location: 'Williman Room, Benson Memorial Center'
   },
