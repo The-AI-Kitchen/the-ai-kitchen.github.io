@@ -296,7 +296,7 @@ window.AI_KITCHEN_FALL_SESSIONS = [
   }
 ];
 
-// Winter Quarter 2027. Session rooms and final activities are still being set.
+// Winter Quarter 2027. Rooms are assigned for all ten Fridays.
 // Tentative sessions appear on the schedule with an explicit status, but are
 // excluded from the home-page next-session spotlight until confirmed.
 window.AI_KITCHEN_WINTER_SESSIONS = [
@@ -312,7 +312,23 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
     description: 'See how Shriya uses personal AI agents to support everyday tasks and get time back in her day. Explore her workflow with Instinct and Muse; the hands-on activity and preparation details will follow.',
     initials: 'SG',
     note: '1:00\u20133:00 p.m.',
-    location: 'Room to be announced \u00b7 Santa Clara University'
+    location: 'Williman Room, Benson Memorial Center'
+  },
+  {
+    date: '2027-01-15',
+    label: 'Jan 15',
+    name: 'Speaker to be announced',
+    tbd: true,
+    note: '1:00\u20133:00 p.m.',
+    location: 'Williman Room, Benson Memorial Center'
+  },
+  {
+    date: '2027-01-22',
+    label: 'Jan 22',
+    name: 'Speaker to be announced',
+    tbd: true,
+    note: '1:00\u20133:00 p.m.',
+    location: 'Williman Room, Benson Memorial Center'
   },
   {
     date: '2027-01-29',
@@ -325,7 +341,7 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
     url: 'https://www.linkedin.com/in/a16h/',
     photo: 'speakers/adam-smith.jpeg',
     initials: 'AS',
-    location: 'Room to be announced \u00b7 Santa Clara University',
+    location: 'Williman Room, Benson Memorial Center',
     note: '1:00\u20133:00 p.m.'
   },
   {
@@ -336,11 +352,26 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
     photo: 'speakers/rabindra-ratan.jpeg',
     title: 'Professor, Michigan State University \u00b7 Visiting Scholar, Stanford University',
     topic: 'AI Avatars That Strengthen Human Connection',
-    description: 'How can AI avatars and XR strengthen relationships between people? Explore ways to support human interconnectedness while preserving human values and agency. The session concept and hands-on activity are still being developed.',
+    description: 'How can AI avatars and XR strengthen relationships between people? Explore ways to support human interconnectedness while preserving human values and agency. The title and hands-on activity are still being developed.',
     initials: 'RR',
-    tentative: true,
     note: '1:00\u20133:00 p.m.',
-    location: 'Room to be announced \u00b7 Santa Clara University'
+    location: 'Williman Room, Benson Memorial Center'
+  },
+  {
+    date: '2027-02-12',
+    label: 'Feb 12',
+    name: 'Speaker to be announced',
+    tbd: true,
+    note: '1:00\u20133:00 p.m.',
+    location: 'Williman Room, Benson Memorial Center'
+  },
+  {
+    date: '2027-02-19',
+    label: 'Feb 19',
+    name: 'Speaker to be announced',
+    tbd: true,
+    note: '1:00\u20133:00 p.m.',
+    location: 'Sobrato Residence Hall 024BC'
   },
   {
     date: '2027-02-26',
@@ -352,7 +383,22 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
     photo: 'speakers/danielle-heitmuller.jpeg',
     initials: 'DH',
     note: '1:00\u20133:00 p.m.',
-    location: 'Room to be announced \u00b7 Santa Clara University'
+    location: 'Williman Room, Benson Memorial Center'
+  },
+  {
+    date: '2027-03-05',
+    label: 'Mar 5',
+    name: 'Speaker to be announced',
+    tbd: true,
+    note: '1:00\u20133:00 p.m.',
+    location: 'Sobrato Residence Hall 024BC'
+  },
+  {
+    date: '2027-03-12',
+    label: 'Mar 12',
+    name: 'Speaker to be announced',
+    tbd: true,
+    note: '1:00\u20133:00 p.m.',
+    location: 'Williman Room, Benson Memorial Center'
   }
 ];
-

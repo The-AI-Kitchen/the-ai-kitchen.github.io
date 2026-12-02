@@ -172,8 +172,8 @@
     <div class="container">
       <h2 class="schedule-quarter reveal" id="winter-heading">Winter Quarter 2027 <span class="schedule-quarter-tag">&middot; Taking shape</span></h2>
       <p class="section-intro reveal delay-1">
-        Fridays, 1:00&ndash;3:00 p.m. &middot; Santa Clara University. Rooms to be announced.
-        More sessions are on the way; tentative sessions are marked below.
+        Fridays, 1:00&ndash;3:00 p.m. &middot; Santa Clara University.
+        Rooms are reserved for all ten Fridays. We’ll add speakers as sessions are confirmed.
       </p>
       <div class="schedule-grid" id="winter-grid" role="list" aria-labelledby="winter-heading"></div>
     </div>
@@ -282,7 +282,7 @@
 
 
   <!-- ===== Schedule data (single source of truth, shared with index.html) ===== -->
-  <script src="sessions.js?v=20261202-adam-jan29"></script>
+  <script src="sessions.js?v=20261202-winter-rooms"></script>
 
   <!-- ===== Render schedule cards from sessions.js (shared by all quarters) ===== -->
   <script>
@@ -328,6 +328,11 @@
         return '<span class="student-host">Student host: ' + name + '</span>';
       }
 
+      function sessionDetails(s) {
+        var details = [s.note, s.location].filter(Boolean).join(' \u00b7 ');
+        return details ? '<span class="schedule-title">' + esc(details) + '</span>' : '';
+      }
+
       function recordingLink(s) {
         return s.youtubeId
           ? '<a class="schedule-recording-link" href="https://www.youtube.com/watch?v=' + encodeURIComponent(s.youtubeId) + '" target="_blank" rel="noopener noreferrer">Watch recording <span aria-hidden="true">↗</span></a>'
@@ -356,7 +361,7 @@
                 ? '<span class="schedule-topic">' + esc(s.topic) + '</span>' +
                   '<span class="schedule-title">' + esc(s.name) + '</span>'
                 : '<span class="schedule-topic" style="color: var(--text-muted);">' + esc(s.name) + '</span>') +
-              (s.note ? '<span class="schedule-title">' + esc(s.note) + '</span>' : '') +
+              sessionDetails(s) +
               studentHost(s) +
               roomAlert(s) +
             '</div>' +
@@ -406,7 +411,7 @@
               : speakerName(s)) +
             (s.title ? '<span class="schedule-title">' + esc(s.title) + (s.copresenter ? ' \u00b7 ' + esc(s.copresenter.title) : '') + '</span>' : '') +
             toolsHtml +
-            (s.note ? '<span class="schedule-title">' + esc(s.note) + '</span>' : '') +
+            sessionDetails(s) +
             studentHost(s) +
             roomAlert(s) +
             flexAlert(s) +
