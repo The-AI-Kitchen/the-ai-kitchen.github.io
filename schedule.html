@@ -19,12 +19,8 @@
   <link rel="stylesheet" href="session-tools.css?v=20261002">
 
   <style>
-    /* Muted "Completed" tag on the past quarter heading */
-    .schedule-quarter-tag { color: var(--text-muted); font-weight: 500; }
     .schedule-subtitle { display: block; margin: -3px 0 10px; font: 600 16px/1.5 var(--sans); color: var(--green); }
     .schedule-status { display: inline-block; align-self: flex-start; margin: 0 0 8px; padding: 4px 9px; border: 1px solid currentColor; border-radius: var(--radius-sm); color: #803118; font: 600 13px/1.4 var(--sans); }
-
-    .schedule-card:target { scroll-margin-top: 5rem; }
 
     /* One-off room changes are flagged on the affected card, not in the quarter
        intro, so the standard room stays the thing people remember. The card sits
@@ -69,35 +65,27 @@
       line-height: 1.35;
     }
 
-    /* Keep current dates close to the page heading; preparation lives below. */
     .site-page.schedule-page #current { padding-top: 28px; }
     .site-page.schedule-page #current .page-heading-peek { margin-bottom: 12px; }
     .site-page.schedule-page #current .section-heading { margin-bottom: 0; }
-    .schedule-location { margin: 0 0 18px; font: 500 16px/1.5 var(--sans); }
-    .schedule-location a { display: inline-block; margin-left: 12px; }
-    .schedule-recordings-intro { margin: 0 0 18px; font: 500 15px/1.5 var(--sans); }
-    .schedule-recordings-intro a { text-decoration: underline; text-underline-offset: 4px; }
-    .schedule-recording-link { display: inline-flex; align-self: flex-start; align-items: center; gap: 5px; min-height: 32px; margin-top: 10px; font: 650 14px/1.5 var(--sans); text-decoration: underline; text-underline-offset: 4px; }
-    .schedule-prep-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 4px 20px;
-      padding: 10px 16px;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      background: var(--mint-light);
-      color: var(--green);
-    }
-    .schedule-prep-banner p { margin: 0; font: 400 14px/1.5 var(--sans); }
-    .schedule-prep-banner a { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; font: 650 14px/1.5 var(--sans); }
-    .schedule-quarter-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; margin: 24px 0 16px; }
-    .site-page.schedule-page .schedule-quarter-header .schedule-quarter { margin: 0; }
-    .site-page.schedule-page .schedule-quarter-header .schedule-subscribe { margin: 0; text-align: left; font-size: 13px; }
-    .site-page.schedule-page #fall-grid { margin-top: 0; }
+    .schedule-jumps { display: flex; flex-wrap: wrap; gap: 4px 20px; font: 600 15px/1.5 var(--sans); }
+    .schedule-jumps a, .schedule-venue a, .schedule-group-header > a, .schedule-recording-link { text-decoration: underline; text-underline-offset: 4px; }
+    .schedule-recording-link { display: inline-flex; align-self: flex-start; align-items: center; gap: 5px; min-height: 32px; margin-top: 10px; font: 650 14px/1.5 var(--sans); }
+    .schedule-group-header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 24px; margin-bottom: 18px; }
+    #current .schedule-group-header { margin-top: 28px; }
+    .schedule-group-header h2 { margin: 0; color: var(--green); font: 700 clamp(1.5rem, 3vw, 2rem)/1.2 var(--sans); }
+    .schedule-group-header > a, .site-page.schedule-page .schedule-subscribe { margin: 0; text-align: left; font: 500 14px/1.5 var(--sans); }
+    .schedule-quarters > section + section { margin-top: 32px; }
+    .schedule-quarters h3.schedule-term { margin: 0 0 4px; color: var(--green); font: 700 19px/1.35 var(--sans); }
+    .schedule-venue { margin: 0 0 14px; color: var(--text-secondary); font: 400 16px/1.45 var(--sans); }
+    .schedule-quarters .schedule-grid { margin: 0; }
+    .schedule-today { display: block; margin-top: 3px; font: 650 14px/1.4 var(--sans); }
+    .schedule-other-dates { margin-top: 24px; border-top: 1px solid var(--line); }
+    .schedule-other-dates summary { width: fit-content; padding: 12px 0; cursor: pointer; color: var(--green); font: 650 16px/1.5 var(--sans); }
+    .schedule-other-dates[open] summary { margin-bottom: 8px; }
+    .schedule-page :is(.schedule-card, .schedule-quarters section, #past, #getting-started):target { scroll-margin-top: 5rem; }
     .site-page.schedule-page .schedule-preparation { padding-block: 40px; }
-    .site-page.schedule-page #getting-started { margin-top: 0; scroll-margin-top: 24px; }
+    .site-page.schedule-page #getting-started { margin-top: 0; }
     .schedule-how { max-width: 850px; margin-top: 36px; }
     .schedule-how h2 { font-size: 26px; margin-bottom: 14px; }
     .site-page.schedule-page .schedule-how .section-intro { margin: 0 0 16px; text-align: left; }
@@ -107,10 +95,6 @@
       .site-page.schedule-page #current .section-heading { font-size: 32px; }
       .site-page.schedule-page #current .page-peek { width: 72px; height: 76px; margin-left: 0; }
       .site-page.schedule-page #current .page-veggie-tomato { width: 69.4px; height: 79.5px; background-size: 262.2px 262.2px; background-position: -183.8px -164.6px; transform: translateY(12.5px); }
-      .schedule-location { font-size: 14px; }
-      .schedule-prep-banner { padding: 10px 14px; }
-      .schedule-quarter-header { margin-top: 20px; }
-      .site-page.schedule-page .schedule-quarter-header .schedule-quarter { font-size: 23px; }
     }
   </style>
   <link rel="stylesheet" href="site-shell.css">
@@ -135,25 +119,17 @@
 
   <main id="main" tabindex="-1">
 
-  <!-- ===== CURRENT QUARTER: FALL ===== -->
   <section class="section section--alt" id="current">
     <div class="container">
       <div class="page-heading-peek"><h1 class="section-heading reveal"><em>Taste Test</em> Schedule</h1><div class="page-peek" aria-hidden="true"><span class="page-veggie-tomato"></span></div></div>
+      <nav class="schedule-jumps" aria-label="On this page">
+        <a href="#past" id="past-link" hidden>Past sessions</a>
+        <a href="recordings.html">Recordings</a>
+        <a href="#getting-started">What to bring</a>
+      </nav>
 
-      <p class="schedule-location">
-        Fall sessions: Fridays at 1:00 p.m. &middot; Benson 036 (California Mission Room)
-        <a href="https://docs.google.com/document/d/183Ro43EVI7GLUZzQPJxGG65-fi1HjjMZV5E3wEpY_uQ/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Directions</a>
-      </p>
-
-      <p class="schedule-recordings-intro">Looking for past sessions? <a href="recordings.html">Browse recordings <span aria-hidden="true">→</span></a></p>
-
-      <aside class="schedule-prep-banner" aria-label="Recommended tools">
-        <p><strong>Ready to build?</strong> Bring your laptop.</p>
-        <a href="#getting-started">Tools &amp; free student offers <span aria-hidden="true">&darr;</span></a>
-      </aside>
-
-      <div class="schedule-quarter-header">
-        <h2 class="schedule-quarter" id="fall-heading">Fall Quarter 2026</h2>
+      <div class="schedule-group-header">
+        <h2 id="upcoming-heading">Upcoming sessions</h2>
         <p class="schedule-subscribe">
           Subscribe:
           <a href="https://calendar.google.com/calendar/u/0/r?cid=c_65897020b77ac3e46324b38ad1ca4588a7f92815f3926a76bd855684906732d5%40group.calendar.google.com" target="_blank" rel="noopener noreferrer">Google Calendar</a>
@@ -161,25 +137,55 @@
           <a href="webcal://calendar.google.com/calendar/ical/c_65897020b77ac3e46324b38ad1ca4588a7f92815f3926a76bd855684906732d5%40group.calendar.google.com/public/basic.ics">Apple / Outlook</a>
         </p>
       </div>
-
       <noscript><p class="section-intro">For the latest dates and session details, open the <a href="https://calendar.google.com/calendar/u/0/r?cid=c_65897020b77ac3e46324b38ad1ca4588a7f92815f3926a76bd855684906732d5%40group.calendar.google.com" target="_blank" rel="noopener noreferrer">AI Kitchen calendar</a>.</p></noscript>
-      <div class="schedule-grid" id="fall-grid"></div>
+      <div class="schedule-quarters" id="upcoming-quarters"></div>
+      <p id="no-upcoming" hidden>New sessions will appear here as speakers are announced.</p>
+      <details class="schedule-other-dates" id="open-dates" hidden>
+        <summary>Dates awaiting a speaker (<span id="open-count"></span>)</summary>
+        <div class="schedule-quarters" id="open-quarters"></div>
+      </details>
     </div>
   </section>
 
-  <!-- ===== WINTER 2027 (upcoming) ===== -->
-  <section class="section" id="winter" aria-labelledby="winter-heading">
+  <section class="section" id="past" aria-labelledby="past-heading" hidden>
     <div class="container">
-      <h2 class="schedule-quarter reveal" id="winter-heading">Winter Quarter 2027 <span class="schedule-quarter-tag">&middot; Taking shape</span></h2>
-      <p class="section-intro reveal delay-1">
-        Fridays, 1:00&ndash;3:00 p.m. &middot; Santa Clara University.
-        Rooms are reserved for all ten Fridays. We’ll add speakers as sessions are confirmed.
-      </p>
-      <div class="schedule-grid" id="winter-grid" role="list" aria-labelledby="winter-heading"></div>
+      <div class="schedule-group-header">
+        <h2 id="past-heading">Past sessions</h2>
+        <a href="recordings.html">Browse recordings</a>
+      </div>
+      <div class="schedule-quarters" id="past-quarters"></div>
+      <details class="schedule-other-dates" id="past-notices" hidden>
+        <summary>Cancellations and other past dates</summary>
+        <div class="schedule-quarters" id="past-notice-quarters"></div>
+      </details>
     </div>
   </section>
 
-  <!-- ===== BUILD PREPARATION: AFTER CURRENT SESSIONS ===== -->
+  <!-- Quarter notes are shared by the upcoming schedule and archive. Keep quarters in calendar order. -->
+  <template id="schedule-quarters">
+    <section data-quarter="spring" data-sessions="AI_KITCHEN_SESSIONS">
+      <h3 class="schedule-term">Spring Quarter 2026</h3>
+      <p class="schedule-venue">Fridays, 1:30&ndash;5:00 p.m. &middot; Lucas 306, Santa Clara University. Most sessions have a recap page with the recording, slides, and exercises.</p>
+      <div class="schedule-grid" data-grid="schedule-grid" role="list"></div>
+    </section>
+    <section data-quarter="summer" data-sessions="AI_KITCHEN_SUMMER_SESSIONS">
+      <h3 class="schedule-term">Summer Test Kitchen 2026</h3>
+      <p class="schedule-venue">Thursdays, 2:30&ndash;4:30 p.m. &middot; SCDI 3115, Santa Clara University. Summer sessions were smaller and more workshop-style than the standard AI Kitchen, with more hands-on mentorship from industry guests and faculty.</p>
+      <div class="schedule-grid" data-grid="summer-grid" role="list"></div>
+    </section>
+    <section data-quarter="fall" data-sessions="AI_KITCHEN_FALL_SESSIONS">
+      <h3 class="schedule-term">Fall Quarter 2026</h3>
+      <p class="schedule-venue">Fridays at 1:00 p.m. &middot; Benson 036 (California Mission Room) &middot; <a href="https://docs.google.com/document/d/183Ro43EVI7GLUZzQPJxGG65-fi1HjjMZV5E3wEpY_uQ/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Directions</a></p>
+      <div class="schedule-grid" data-grid="fall-grid" role="list"></div>
+    </section>
+    <section data-quarter="winter" data-sessions="AI_KITCHEN_WINTER_SESSIONS">
+      <h3 class="schedule-term">Winter Quarter 2027</h3>
+      <p class="schedule-venue">Fridays, 1:00&ndash;3:00 p.m. &middot; Santa Clara University</p>
+      <div class="schedule-grid" data-grid="winter-grid" role="list"></div>
+    </section>
+  </template>
+
+  <!-- ===== BUILD PREPARATION ===== -->
   <section class="section schedule-preparation">
     <div class="container">
       <aside class="session-tools" id="getting-started" aria-labelledby="session-tools-heading" tabindex="-1">
@@ -221,29 +227,6 @@
         email <a href="mailto:klukoff@scu.edu">klukoff@scu.edu</a>.
       </p>
       </div>
-    </div>
-  </section>
-
-  <!-- ===== SUMMER 2026 (completed) ===== -->
-  <section class="section" id="summer">
-    <div class="container">
-      <h2 class="schedule-quarter reveal">Summer Test Kitchen 2026 <span class="schedule-quarter-tag">&middot; Completed</span></h2>
-      <p class="section-intro reveal delay-1">
-        Thursdays, 2:30&ndash;4:30 p.m. &middot; SCDI 3115, Santa Clara University. Summer sessions were smaller and
-        more workshop-style than the standard AI Kitchen, with more hands-on mentorship from industry guests and faculty.
-      </p>
-      <div class="schedule-grid" id="summer-grid"></div>
-    </div>
-  </section>
-
-  <!-- ===== SPRING 2026 (completed, shown below summer) ===== -->
-  <section class="section section--alt" id="spring">
-    <div class="container">
-      <h2 class="schedule-quarter reveal">Spring Quarter 2026 <span class="schedule-quarter-tag">&middot; Completed</span></h2>
-      <p class="section-intro reveal delay-1">
-        Fridays, 1:30&ndash;5:00 p.m. &middot; Lucas 306, Santa Clara University. Most sessions have a recap page with the recording, slides, and exercises.
-      </p>
-      <div class="schedule-grid" id="schedule-grid"></div>
     </div>
   </section>
 
@@ -341,11 +324,15 @@
 
       function card(s, i) {
         var delay = 'delay-' + Math.min(3, Math.floor(i / 2) + 1);
+        var dateLabel = '<time datetime="' + esc(s.date) + '">' + esc(s.label) + '</time>' +
+          (s.date === today ? '<span class="schedule-today">Today</span>' : '');
         var roomClass = s.roomChange ? ' schedule-card--room-change' : '';
 
+        var itemAttributes = ' id="session-' + esc(s.date) + '" role="listitem"';
+
         if (s.cancelled) {
-          return '<div class="schedule-card reveal ' + delay + '">' +
-            '<div class="schedule-date" style="text-decoration: line-through; text-decoration-color: var(--text-muted);">' + esc(s.label) + '</div>' +
+          return '<div class="schedule-card reveal ' + delay + '"' + itemAttributes + '>' +
+            '<div class="schedule-date" style="text-decoration: line-through; text-decoration-color: var(--text-muted);">' + dateLabel + '</div>' +
             '<div class="schedule-info">' +
               '<span class="schedule-topic" style="color: var(--text-muted);">' + esc(s.cancellationTitle || s.topic || 'Session cancelled') + '</span>' +
               (s.cancellationNote ? '<span class="schedule-description">' + esc(s.cancellationNote) + '</span>' : '') +
@@ -354,8 +341,8 @@
         }
 
         if (s.tbd) {
-          return '<div class="schedule-card schedule-card--tbd reveal ' + delay + roomClass + '">' +
-            '<div class="schedule-date">' + esc(s.label) + '</div>' +
+          return '<div class="schedule-card schedule-card--tbd reveal ' + delay + roomClass + '"' + itemAttributes + '>' +
+            '<div class="schedule-date">' + dateLabel + '</div>' +
             '<div class="schedule-info">' +
               (s.topic
                 ? '<span class="schedule-topic">' + esc(s.topic) + '</span>' +
@@ -375,8 +362,8 @@
           var fTopic = s.topicUrl
             ? '<a href="' + esc(s.topicUrl) + '" class="schedule-topic">' + esc(s.topic) + ' &rarr;</a>'
             : '<span class="schedule-topic">' + esc(s.topic) + '</span>';
-          return '<div class="schedule-card schedule-card--featured reveal ' + delay + '">' +
-            '<div class="schedule-date">' + esc(s.label) + '</div>' +
+          return '<div class="schedule-card schedule-card--featured reveal ' + delay + '"' + itemAttributes + '>' +
+            '<div class="schedule-date">' + dateLabel + '</div>' +
             '<div class="schedule-info">' +
               fName +
               '<span class="schedule-title">' + esc(s.title) + '</span>' +
@@ -395,8 +382,8 @@
           ? '<span class="schedule-tools"><span class="schedule-tools-label">Tools:</span> ' + s.tools.map(esc).join(', ') + '</span>'
           : '';
 
-        return '<div id="session-' + esc(s.date) + '" class="schedule-card reveal ' + delay + roomClass + '">' +
-          '<div class="schedule-date">' + esc(s.label) + '</div>' +
+        return '<div class="schedule-card reveal ' + delay + roomClass + '"' + itemAttributes + '>' +
+          '<div class="schedule-date">' + dateLabel + '</div>' +
           '<div class="schedule-info">' +
             (s.tentative ? '<span class="schedule-status">' + esc(s.tentativeLabel || 'Tentative session \u00b7 working title') + '</span>' : '') +
             topicHtml +
@@ -422,16 +409,54 @@
         '</div>';
       }
 
-      function render(gridId, sessions) {
-        var grid = document.getElementById(gridId);
-        if (!grid) return;
-        grid.innerHTML = (sessions || []).map(card).join('');
+      // Use the campus calendar day so a visitor's time zone cannot archive today's talk early.
+      const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit'
+      }).formatToParts(new Date());
+      const date = Object.fromEntries(parts.map(part => [part.type, part.value]));
+      const today = [date.year, date.month, date.day].join('-');
+      const upcoming = document.getElementById('upcoming-quarters');
+      const open = document.getElementById('open-quarters');
+      const past = document.getElementById('past-quarters');
+      const pastNotices = document.getElementById('past-notice-quarters');
+
+      function renderQuarter(container, template, sessions) {
+        if (!sessions.length) return;
+        const group = template.cloneNode(true);
+        // Existing quarter links land on its upcoming dates, or on its archive after the quarter ends.
+        const quarterId = template.dataset.quarter;
+        const prefix = document.getElementById(quarterId) ? container.id + '-' : '';
+        group.id = prefix + quarterId;
+        const heading = group.querySelector('h3');
+        heading.id = group.id + '-heading';
+        const grid = group.querySelector('.schedule-grid');
+        grid.id = prefix + grid.dataset.grid;
+        grid.setAttribute('aria-labelledby', heading.id);
+        grid.innerHTML = sessions.map(card).join('');
+        if (container === past || container === pastNotices) container.prepend(group);
+        else container.append(group);
       }
 
-      render('fall-grid', window.AI_KITCHEN_FALL_SESSIONS);
-      render('winter-grid', window.AI_KITCHEN_WINTER_SESSIONS);
-      render('summer-grid', window.AI_KITCHEN_SUMMER_SESSIONS);
-      render('schedule-grid', window.AI_KITCHEN_SESSIONS);
+      let openCount = 0;
+      for (const quarter of document.getElementById('schedule-quarters').content.children) {
+        const sessions = (window[quarter.dataset.sessions] || []).slice().sort((a, b) => a.date.localeCompare(b.date));
+        const upcomingDates = sessions.filter(s => s.date >= today);
+        const openDates = upcomingDates.filter(s => s.tbd && !s.cancelled);
+        const pastDates = sessions.filter(s => s.date < today).reverse();
+        renderQuarter(upcoming, quarter, upcomingDates.filter(s => !s.tbd || s.cancelled));
+        renderQuarter(open, quarter, openDates);
+        renderQuarter(past, quarter, pastDates.filter(s => !s.tbd && !s.cancelled));
+        renderQuarter(pastNotices, quarter, pastDates.filter(s => s.tbd || s.cancelled));
+        openCount += openDates.length;
+      }
+
+      document.getElementById('open-count').textContent = openCount;
+      document.getElementById('open-dates').hidden = openCount === 0;
+      document.getElementById('no-upcoming').hidden = upcoming.childElementCount > 0;
+      document.getElementById('past-notices').hidden = pastNotices.childElementCount === 0;
+      const hasPastDates = past.childElementCount + pastNotices.childElementCount > 0;
+      document.getElementById('past').hidden = !hasPastDates;
+      document.getElementById('past-link').hidden = !hasPastDates;
     })();
   </script>
 
