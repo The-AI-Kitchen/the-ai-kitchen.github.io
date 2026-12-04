@@ -161,7 +161,7 @@
     </div>
   </section>
 
-  <!-- Quarter notes are shared by the upcoming schedule and archive. Keep quarters in calendar order. -->
+  <!-- Quarter notes are shared by the upcoming schedule and archive. Their dates determine the order. -->
   <template id="schedule-quarters">
     <section data-quarter="spring" data-sessions="AI_KITCHEN_SESSIONS">
       <h3 class="schedule-term">Spring Quarter 2026</h3>
@@ -409,12 +409,11 @@
         '</div>';
       }
 
-      // Use the campus calendar day so a visitor's time zone cannot archive today's talk early.
-      const parts = new Intl.DateTimeFormat('en-US', {
+      const campusDate = new Intl.DateTimeFormat('en-US', {
         timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit'
-      }).formatToParts(new Date());
-      const date = Object.fromEntries(parts.map(part => [part.type, part.value]));
-      const today = [date.year, date.month, date.day].join('-');
+      });
+      let today;
+      let dayCheckTimer;
       const upcoming = document.getElementById('upcoming-quarters');
       const open = document.getElementById('open-quarters');
       const past = document.getElementById('past-quarters');
@@ -437,40 +436,64 @@
         else container.append(group);
       }
 
-      let openCount = 0;
-      for (const quarter of document.getElementById('schedule-quarters').content.children) {
-        const sessions = (window[quarter.dataset.sessions] || []).slice().sort((a, b) => a.date.localeCompare(b.date));
-        const upcomingDates = sessions.filter(s => s.date >= today);
-        const openDates = upcomingDates.filter(s => s.tbd && !s.cancelled);
-        const pastDates = sessions.filter(s => s.date < today).reverse();
-        renderQuarter(upcoming, quarter, upcomingDates.filter(s => !s.tbd || s.cancelled));
-        renderQuarter(open, quarter, openDates);
-        renderQuarter(past, quarter, pastDates.filter(s => !s.tbd && !s.cancelled));
-        renderQuarter(pastNotices, quarter, pastDates.filter(s => s.tbd || s.cancelled));
-        openCount += openDates.length;
+      const quarters = Array.from(document.getElementById('schedule-quarters').content.children, template => ({
+        template,
+        sessions: (window[template.dataset.sessions] || []).slice().sort((a, b) => a.date.localeCompare(b.date))
+      })).filter(quarter => quarter.sessions.length);
+      quarters.sort((a, b) => a.sessions[0].date.localeCompare(b.sessions[0].date));
+
+      const observer = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      }, { threshold: 0.15 });
+
+      function renderSchedule() {
+        if (observer) observer.disconnect();
+        for (const container of [upcoming, open, past, pastNotices]) container.replaceChildren();
+        let openCount = 0;
+        for (const { template, sessions } of quarters) {
+          const upcomingDates = sessions.filter(s => s.date >= today);
+          const openDates = upcomingDates.filter(s => s.tbd && !s.cancelled);
+          const pastDates = sessions.filter(s => s.date < today).reverse();
+          renderQuarter(upcoming, template, upcomingDates.filter(s => !s.tbd || s.cancelled));
+          renderQuarter(open, template, openDates);
+          renderQuarter(past, template, pastDates.filter(s => !s.tbd && !s.cancelled));
+          renderQuarter(pastNotices, template, pastDates.filter(s => s.tbd || s.cancelled));
+          openCount += openDates.length;
+        }
+
+        document.getElementById('open-count').textContent = openCount;
+        document.getElementById('open-dates').hidden = openCount === 0;
+        document.getElementById('no-upcoming').hidden = upcoming.childElementCount > 0;
+        document.getElementById('past-notices').hidden = pastNotices.childElementCount === 0;
+        const hasPastDates = past.childElementCount + pastNotices.childElementCount > 0;
+        document.getElementById('past').hidden = !hasPastDates;
+        document.getElementById('past-link').hidden = !hasPastDates;
+        if (observer) document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
       }
 
-      document.getElementById('open-count').textContent = openCount;
-      document.getElementById('open-dates').hidden = openCount === 0;
-      document.getElementById('no-upcoming').hidden = upcoming.childElementCount > 0;
-      document.getElementById('past-notices').hidden = pastNotices.childElementCount === 0;
-      const hasPastDates = past.childElementCount + pastNotices.childElementCount > 0;
-      document.getElementById('past').hidden = !hasPastDates;
-      document.getElementById('past-link').hidden = !hasPastDates;
-    })();
-  </script>
-
-  <!-- ===== Scroll Reveal Script ===== -->
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
+      function syncCampusDay() {
+        const now = new Date();
+        const parts = Object.fromEntries(campusDate.formatToParts(now).map(part => [part.type, part.value]));
+        const day = [parts.year, parts.month, parts.day].join('-');
+        if (day !== today) {
+          today = day;
+          renderSchedule();
         }
-      });
-    }, { threshold: 0.15 });
 
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        window.clearTimeout(dayCheckTimer);
+        if (!document.hidden) {
+          // Pacific midnight is on a UTC hour boundary in both standard and daylight time.
+          const hour = 60 * 60 * 1000;
+          dayCheckTimer = window.setTimeout(syncCampusDay, hour - (now.getTime() % hour));
+        }
+      }
+
+      syncCampusDay();
+      document.addEventListener('visibilitychange', syncCampusDay);
+      window.addEventListener('pageshow', syncCampusDay);
+    })();
   </script>
 
   <script src="site-shell.js" defer></script>
