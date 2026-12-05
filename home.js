@@ -76,12 +76,13 @@
   }
   document.getElementById('spotlight-finish').textContent = /soft finish/i.test(note) ? 'Soft finish · stay to experiment' : '';
   var location = document.getElementById('spotlight-location');
-  if (next.location) { location.textContent = next.location; }
+  var sessionLocation = window.aiKitchenSessionLocation(next);
+  if (sessionLocation) { location.textContent = sessionLocation; }
   else if (next.roomChange) { location.textContent = next.roomChange; location.classList.add('home-room-alert'); }
   else if (next.featured) { location.textContent = (next.title || '').split(' · ').slice(1).join(' · '); }
   else if (spring.indexOf(next) !== -1) { location.textContent = 'Lucas 306 · Santa Clara University'; }
   else { location.appendChild(document.createTextNode('Benson 036')); location.appendChild(document.createElement('br')); location.appendChild(document.createTextNode('California Mission Room')); }
-  if (next.location || next.roomChange || next.featured || spring.indexOf(next) !== -1) {
+  if (sessionLocation || next.roomChange || next.featured || spring.indexOf(next) !== -1) {
     document.getElementById('spotlight-directions').hidden = true; document.getElementById('spotlight-directions-divider').hidden = true;
   }
   card.hidden = false;

@@ -3,6 +3,13 @@
 // pages will pick up the change. The recordings archive also uses this data.
 // Add youtubeId only after a recording is available, then refresh its static
 // HTML with: node scripts/build-recordings.mjs
+// A published room assignment or one-off room change takes precedence over the default.
+window.aiKitchenSessionLocation = function (session) {
+  if (session.location) return session.location;
+  if (session.date >= '2027-02-12' && !session.roomChange) return 'AI Center, Heafey Hall';
+  return '';
+};
+
 window.AI_KITCHEN_SESSIONS = [
   {
     date: '2026-04-24',
@@ -360,16 +367,14 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
     photo: 'speakers/bani-malhotra.jpeg',
     initials: 'BM',
     tools: ['Claude'],
-    note: '1:00\u20133:00 p.m.',
-    location: 'Williman Room, Benson Memorial Center'
+    note: '1:00\u20133:00 p.m.'
   },
   {
     date: '2027-02-19',
     label: 'Feb 19',
     name: 'Speaker to be announced',
     tbd: true,
-    note: '1:00\u20133:00 p.m.',
-    location: 'Sobrato Residence Hall 024BC'
+    note: '1:00\u20133:00 p.m.'
   },
   {
     date: '2027-02-26',
@@ -380,23 +385,20 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
     url: 'https://www.scu.edu/cas/art/faculty-and-staff/danielle-heitmuller/',
     photo: 'speakers/danielle-heitmuller.jpeg',
     initials: 'DH',
-    note: '1:00\u20133:00 p.m.',
-    location: 'Williman Room, Benson Memorial Center'
+    note: '1:00\u20133:00 p.m.'
   },
   {
     date: '2027-03-05',
     label: 'Mar 5',
     name: 'Speaker to be announced',
     tbd: true,
-    note: '1:00\u20133:00 p.m.',
-    location: 'Sobrato Residence Hall 024BC'
+    note: '1:00\u20133:00 p.m.'
   },
   {
     date: '2027-03-12',
     label: 'Mar 12',
     name: 'Speaker to be announced',
     tbd: true,
-    note: '1:00\u20133:00 p.m.',
-    location: 'Williman Room, Benson Memorial Center'
+    note: '1:00\u20133:00 p.m.'
   }
 ];

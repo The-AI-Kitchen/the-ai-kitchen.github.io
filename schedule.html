@@ -180,7 +180,7 @@
     </section>
     <section data-quarter="winter" data-sessions="AI_KITCHEN_WINTER_SESSIONS">
       <h3 class="schedule-term">Winter Quarter 2027</h3>
-      <p class="schedule-venue">Fridays, 1:00&ndash;3:00 p.m. &middot; Santa Clara University</p>
+      <p class="schedule-venue">Fridays, 1:00&ndash;3:00 p.m. at Santa Clara University. Starting February 12, we plan to meet in the new AI Center in Heafey Hall.</p>
       <div class="schedule-grid" data-grid="winter-grid" role="list"></div>
     </section>
   </template>
@@ -265,7 +265,7 @@
 
 
   <!-- ===== Schedule data (single source of truth, shared with index.html) ===== -->
-  <script src="sessions.js?v=20261202-bani-feb12"></script>
+  <script src="sessions.js?v=20261205-heafey"></script>
 
   <!-- ===== Render schedule cards from sessions.js (shared by all quarters) ===== -->
   <script>
@@ -312,7 +312,7 @@
       }
 
       function sessionDetails(s) {
-        var details = [s.note, s.location].filter(Boolean).join(' \u00b7 ');
+        var details = [s.note, window.aiKitchenSessionLocation(s)].filter(Boolean).join(' \u00b7 ');
         return details ? '<span class="schedule-title">' + esc(details) + '</span>' : '';
       }
 
@@ -368,6 +368,7 @@
               fName +
               '<span class="schedule-title">' + esc(s.title) + '</span>' +
               fTopic +
+              sessionDetails(s) +
               studentHost(s) +
               recordingLink(s) +
             '</div>' +
