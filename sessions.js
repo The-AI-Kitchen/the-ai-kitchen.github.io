@@ -285,9 +285,10 @@ window.AI_KITCHEN_FALL_SESSIONS = [
     title: 'SCU PhD Student; GTM Lead, AdaL',
     topic: 'From Data to a Chart and Narrated Video with AI',
     topicUrl: 'data-to-chart-and-narrated-video.html',
+    youtubeId: 'wx0DY4jfybU',
     url: 'https://www.linkedin.com/in/aria-ailearning/',
     photo: 'speakers/aria-shi.jpeg',
-    description: 'Use AdaL Desktop to check a Kaggle dataset, build a chart, and turn it into a short narrated video. Verify the AI’s calculations and refine your explanation for an audience.',
+    description: 'Follow Aria Shi through an AI-assisted workflow: explore Google’s Quick, Draw! dataset, explain a CNN with generated code and a narrated video, test on partial sketches, and apply the process to bike-sharing data.',
     tools: ['AdaL Desktop'],
     initials: 'AS',
     note: '1:00\u20134:00 p.m. \u00b7 soft finish'
