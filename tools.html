@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI Tools Guide for SCU Students — AI Kitchen</title>
-  <meta name="description" content="Free student AI opportunities and a curated tools guide for SCU students. Student offers checked October 2, 2026.">
+  <meta name="description" content="Find AI tools included with your SCU account, verified student offers and practical picks for research, coding, design and more. Updated December 30, 2026.">
 
   <!-- Open Graph -->
   <meta property="og:title" content="AI Tools Guide for SCU Students — AI Kitchen">
-  <meta property="og:description" content="Free student opportunities, what SCU provides, and AI tools for your next project. Student offers checked October 2, 2026.">
+  <meta property="og:description" content="Explore SCU access, free student plans and AI Kitchen picks across ten categories. Updated December 30, 2026.">
   <meta property="og:type" content="website">
 
   <!-- Favicon -->
@@ -140,14 +140,11 @@
     .price-tag.free { background: var(--mint-light); color: #3d6b4e; }
     .price-tag.edu { background: var(--coral-light); color: #8a5c30; }
     .price-tag.paid { background: rgba(196, 122, 106, 0.15); color: #943d2e; }
-    .price-tag.gone { background: rgba(107, 95, 80, 0.12); color: #5e5444; }
 
     /* Content within category blocks */
     .category-block ul { margin: 6px 0 12px 0; padding-left: 20px; }
     .category-block li { margin-bottom: 6px; font-size: 0.9375rem; line-height: 1.6; color: var(--text-secondary); }
     .category-block p { font-size: 0.9375rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 10px; }
-    .category-block ol { margin: 6px 0 12px 0; padding-left: 20px; }
-    .category-block ol li { margin-bottom: 6px; }
 
     .alt-tool { border-top: 1px solid var(--bg-alt); padding-top: 12px; margin-top: 12px; }
 
@@ -170,25 +167,6 @@
       margin-top: 12px;
     }
 
-    .cc-req { color: #943d2e; font-weight: 600; font-size: 13px; }
-    .no-cc { color: #3d6b4e; font-weight: 600; font-size: 13px; }
-
-    /* Changed-since-last-update flag */
-    .changed {
-      display: inline-block;
-      background: #fff3cd;
-      border: 1px solid #e0c96b;
-      color: #7a6520;
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      padding: 1px 6px;
-      border-radius: 3px;
-      margin-right: 6px;
-      vertical-align: 1px;
-    }
-
     /* Summary table */
     table.summary { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
     table.summary thead th { background: var(--cta-bg); color: white; padding: 8px 10px; text-align: left; font-weight: 600; }
@@ -196,43 +174,6 @@
     table.summary tbody :is(th, td) a:not(.tool-link) { color: var(--text-primary); text-decoration: none; }
     table.summary tbody :is(th, td) a:not(.tool-link):hover { color: var(--cta-bg); }
     table.summary tbody tr:nth-child(odd) { background: var(--bg-page); }
-
-    /* The one paid recommendation, called out in the table */
-    table.summary tr.row-pick,
-    table.summary tbody tr.row-pick:nth-child(odd) { background: var(--bg-cta); }
-    table.summary tr.row-pick :is(th, td) { border-bottom-color: rgba(139, 93, 49, 0.25); }
-    table.summary tr.row-pick th:first-child { box-shadow: inset 3px 0 0 var(--cta-bg); }
-    /* --coral drops to 3.9:1 on this warmer background; use the darker amber for AA */
-    table.summary tr.row-pick a.tool-link { color: var(--cta-bg); text-decoration-color: rgba(139, 93, 49, 0.5); }
-    table.summary tr.row-pick a.tool-link:hover { text-decoration-color: var(--cta-bg); }
-
-    .pay-badge {
-      display: inline-block;
-      background: var(--cta-bg);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      padding: 2px 7px;
-      border-radius: 3px;
-      margin-top: 4px;
-      white-space: nowrap;
-    }
-
-    /* Pending categories */
-    .pending-banner {
-      background: #fff3cd;
-      border: 1px solid #e0c96b;
-      border-radius: var(--radius-sm);
-      padding: 8px 14px;
-      font-size: 13px;
-      color: #7a6520;
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-
-    .pending-category { opacity: 0.7; }
 
     /* Standalone blocks (quick reference, notes) */
     .standalone-block {
@@ -318,22 +259,8 @@
       line-height: 1.2;
     }
 
-    .mode-card p { margin-bottom: 8px; font-size: 0.875rem; }
     .mode-card p:last-child { margin-bottom: 0; }
-
-    .mode-card .examples {
-      font-size: 0.8125rem;
-      color: var(--text-muted);
-      border-top: 1px solid rgba(53, 46, 36, 0.1);
-      padding-top: 8px;
-    }
-
-    /* Comparison table */
-    table.compare { width: 100%; border-collapse: collapse; margin: 8px 0 18px 0; font-size: 14px; }
-    table.compare thead th { background: var(--bg-alt); color: var(--text-primary); padding: 8px 10px; text-align: left; font-weight: 700; }
-    table.compare th:first-child { width: 30%; }
-    table.compare tbody :is(th, td) { padding: 8px 10px; border-bottom: 1px solid var(--bg-alt); color: var(--text-secondary); vertical-align: top; }
-    table.compare tbody th { background: transparent; text-align: left; font-weight: 600; color: var(--text-primary); }
+    .mode-card .examples { color: var(--text-muted); }
 
     /* SCU status boxes */
     .scu-box {
@@ -342,24 +269,6 @@
       margin: 14px 0;
       border-left: 4px solid var(--mint);
       background: var(--mint-light);
-    }
-
-    .scu-box.gap {
-      border-left-color: var(--pink);
-      background: rgba(196, 122, 106, 0.09);
-    }
-
-    .scu-box.buy {
-      border-left-color: var(--cta-bg);
-      background: var(--bg-cta);
-    }
-
-    .scu-box h4 {
-      font-family: 'Figtree', sans-serif;
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text-primary);
-      margin-bottom: 6px;
     }
 
     .scu-box p, .scu-box li { font-size: 0.9375rem; line-height: 1.6; color: var(--text-secondary); }
@@ -381,19 +290,64 @@
     /* Responsive table */
     .table-wrap { overflow-x: auto; }
 
-    /* Nav link active state for tools page */
-    .nav-tools-link {
-      font-family: 'Figtree', sans-serif;
-      font-size: 0.875rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      text-decoration: none;
-      padding: 8px 0;
+    .guide-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin-top: 16px;
+      font: 650 0.9375rem/1.5 var(--sans);
     }
 
-    .nav-tools-link:hover {
-      color: var(--coral);
-      text-decoration: none;
+    .guide-links a, .note a, .student-offers .session-tools-option p a {
+      color: var(--rust);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .tools-container { overflow-wrap: break-word; }
+    .tools-subtitle time { white-space: nowrap; }
+    .site-page .tools-container .note { font-size: 1.125rem; }
+    .tools-container .top-pick .label { font-family: var(--sans); margin-bottom: 3px; }
+    .site-page .student-offers :is(.session-tools-intro, .session-tools-option p, li) { font-size: 1.125rem; }
+    .site-page .student-offers .session-tools-option > a { font: 700 0.9375rem/1.45 var(--sans); }
+    .site-page .student-offers .session-tools-checked { font-size: 0.875rem; }
+    .site-page .tools-container .tools-footer-note { font: 400 0.9375rem/1.5 var(--sans); }
+    .site-page .tools-container table.summary { font-size: 1.0625rem; }
+    table.summary thead th { font: 650 0.9375rem/1.4 var(--sans); }
+    table.summary tbody th { font-weight: 600; width: 21%; }
+    table.summary tbody td:first-of-type { width: 23%; }
+    table.summary tbody th a { text-underline-offset: 3px; }
+    #adal, #campus-access { scroll-margin-top: 32px; }
+
+    @media (max-width: 760px) {
+      .tools-container { padding-inline: 0; }
+      .site-page main .page-heading-peek { flex-wrap: nowrap; gap: 6px; }
+      .site-page main .page-heading-peek .page-peek { flex: 0 0 82px; }
+      .site-page main .page-heading-peek > h1 { font-size: clamp(1.75rem, 7vw, 2.125rem); }
+    }
+
+    @media (max-width: 640px) {
+      .site-page main .table-wrap { padding-inline: 12px; }
+      .site-page .tools-container table.summary { font-size: 1rem; margin-bottom: 0; }
+      table.summary, table.summary tbody { display: block; }
+      table.summary thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      table.summary tbody tr {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px 10px;
+        padding: 14px 10px;
+      }
+      table.summary tbody tr :is(th, td) { width: auto; padding: 0; border: none; }
+      table.summary tbody tr td:first-of-type { text-align: right; width: auto; }
+      table.summary tbody tr td:last-child { grid-column: 1 / -1; font: 1.125rem/1.35 var(--serif); }
+      .site-page .tools-container .price-tag { margin: 5px 0 0; display: table; }
+      .site-page main .student-offers { padding-inline: 14px; }
+      .site-page main .student-offers .session-tools-option { padding: 16px; }
+    }
+
+    @media (max-width: 370px) {
+      table.summary tbody tr { grid-template-columns: 1fr; }
+      table.summary tbody tr td:first-of-type { text-align: left; }
     }
   </style>
   <link rel="stylesheet" href="session-tools.css?v=20261002">
@@ -423,8 +377,14 @@
   <section class="section tools-hero">
     <div class="tools-container">
       <div class="page-heading-peek"><h1><em>AI Tools</em> Guide for SCU Students</h1><div class="page-peek" aria-hidden="true"><span class="page-veggie-tomato"></span></div></div>
-      <p class="tools-subtitle">Santa Clara University, Fall 2026. Student offers checked October 2, 2026; general guide updated September 1.<br>
-      A curated reference for students in CS, business, arts, and other disciplines.</p>
+      <p class="tools-subtitle">Santa Clara University &middot; Updated <time datetime="2026-12-30">December 30, 2026</time></p>
+      <nav class="guide-links" aria-label="On this page">
+        <a href="#student-offers">Free access</a>
+        <a href="#top-picks">Picks by category</a>
+        <a href="#modes">Chat and agents</a>
+        <a href="#what-changed">What changed</a>
+        <a href="#notes">Coursework and privacy</a>
+      </nav>
     </div>
   </section>
 
@@ -435,342 +395,200 @@
 <!-- FREE STUDENT OPPORTUNITIES -->
 
 <aside class="session-tools student-offers" id="student-offers" aria-labelledby="student-offers-heading">
-  <h2 id="student-offers-heading">Start with the free student offers</h2>
-  <p class="session-tools-intro">Try these before paying for an AI subscription. Use your school email to verify student status; some offers belong on a personal account.</p>
+  <h2 id="student-offers-heading">Start with what’s free</h2>
+  <p class="session-tools-intro">Studying for a midterm? Sign in with your SCU account. Building an app? Your student email can also unlock tools for a personal project.</p>
   <div class="session-tools-options">
-    <div class="session-tools-option student-offer-featured" data-offer-expires="2026-10-31">
-      <span class="session-tools-label session-tools-label--recommended">Our first recommendation · Claim by Oct 31</span>
-      <h3>ChatGPT Work: 4 months free</h3>
-      <p>Eligible current full- or part-time students at U.S. degree-granting institutions can get <strong>four free months of ChatGPT Plus, including Work</strong>. Verify with SheerID using your school email; your ChatGPT account can use a personal email.</p>
-      <p><strong>Claim by October 31, 2026.</strong> New subscriptions require a payment method and renew at $20/month afterward unless canceled. Canceling early ends access after the current billing period and forfeits later free months.</p>
-      <p>Existing Plus subscriptions billed directly by OpenAI qualify too. App Store and Google Play subscriptions are excluded.</p>
-      <a href="https://chatgpt.com/students/2026/" target="_blank" rel="noopener noreferrer">Claim 4 free months &rarr;</a>
+    <div class="session-tools-option student-offer-featured">
+      <span class="session-tools-label session-tools-label--recommended">Included with SCU</span>
+      <h3>Study with Gemini and Gemini Notebook</h3>
+      <p>Ask <a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Gemini</a> to explain a concept. For questions about a specific reading, open <a href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer">Gemini Notebook</a> (formerly NotebookLM) and follow each citation back to the text.</p>
+      <p>Use your SCU Google account for both. SCU also includes Zoom AI Companion for meeting notes. Get everyone’s consent first.</p>
+      <a href="https://www.scu.edu/ai-resources/ai-tools/" target="_blank" rel="noopener noreferrer">See SCU’s approved tools &rarr;</a>
     </div>
     <div class="session-tools-option">
-      <span class="session-tools-label">Extra help for building</span>
+      <span class="session-tools-label">For building and coding</span>
       <h3>$100 in Codex credits</h3>
-      <p>Current university students enrolled and residing in the U.S. or Canada can claim <strong>$100 in ChatGPT credits for Codex</strong>. Verify student status with your school email; a personal ChatGPT Free, Go, Plus, or Pro account works.</p>
-      <p>One offer per student. Credits expire 12 months after they are granted and apply to Codex usage, rather than API usage.</p>
-      <a href="https://developers.openai.com/community/students" target="_blank" rel="noopener noreferrer">Get student credits &rarr;</a>
+      <p>Current students at a degree-granting university in the U.S. or Canada who live in either country can verify with a university email. A personal ChatGPT Free account works.</p>
+      <p>You can claim this once. Credits cover extra Codex usage and expire 12 months after you receive them. API charges and subscription fees are separate.</p>
+      <a href="https://developers.openai.com/community/students" target="_blank" rel="noopener noreferrer">Check eligibility and claim credits &rarr;</a>
     </div>
   </div>
   <div class="student-offers-more">
-    <h3>More free opportunities</h3>
+    <h3>More student offers</h3>
     <ul>
-      <li data-offer-expires="2026-12-31"><strong><a href="https://gemini.google/students/" target="_blank" rel="noopener noreferrer">Google AI Pro: 12 months free</a>.</strong> Eligible U.S. college students age 18+. Claim by December 31, 2026 on a personal Google account and verify through SheerID. A payment method is required; it renews at $19.99/month afterward unless canceled.</li>
-      <li><strong><a href="https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education" target="_blank" rel="noopener noreferrer">Figma Education</a>.</strong> Verified students and educators get the Professional plan free. Higher education includes Make, Sites, and 3,000 AI credits per month. Students reverify annually.</li>
-      <li><strong><a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students" target="_blank" rel="noopener noreferrer">GitHub Copilot Student</a>.</strong> Free for verified students through GitHub Education. The Student plan uses Auto model selection and excludes third-party agents.</li>
+      <li data-offer-expires="2026-12-31"><strong><a href="https://gemini.google/us/students/" target="_blank" rel="noopener noreferrer">Google AI Pro</a> &middot; Claim by December 31, 2026.</strong> Eligible U.S. college students age 18+ can get 12 months free. Sign in with a personal Google account and <a href="https://support.google.com/googleone/answer/17422238?hl=en" target="_blank" rel="noopener noreferrer">verify through SheerID</a>. A payment method is required. It renews at $19.99/month unless you cancel.</li>
+      <li><strong><a href="https://www.figma.com/education/" target="_blank" rel="noopener noreferrer">Figma for Education</a></strong> gives verified college students free access to Professional features for design and prototyping. Reverify each year.</li>
+      <li><strong><a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students" target="_blank" rel="noopener noreferrer">GitHub Copilot Student</a></strong> is free once you verify through GitHub Education. You can activate it from your education benefits page.</li>
+      <li><strong><a href="https://www.beautiful.ai/education" target="_blank" rel="noopener noreferrer">Beautiful.ai</a></strong> offers a year of Pro to new student subscribers with a verified .edu email. Use the student offer on the education page.</li>
+      <li><strong><a href="https://elevenlabs.io/students" target="_blank" rel="noopener noreferrer">ElevenLabs</a></strong> offers verified students three months of Creator for audio projects. A separate offer gives eligible students a year of ElevenReader Ultra for listening to documents.</li>
     </ul>
   </div>
-  <p class="session-tools-checked">These five opportunities were checked against official offer pages on October 2, 2026. Eligibility and usage limits apply. For subscriptions, set a reminder before your own free period ends.</p>
+  <p class="session-tools-checked">Check the amount due today, the renewal price and the billing date before you sign up. Set a reminder before a free period ends.</p>
 </aside>
 
 <!-- QUICK REFERENCE TABLE -->
 
 <h2 class="standalone-heading" id="top-picks">Top Picks by Category</h2>
-<div class="standalone-block table-wrap" role="region" aria-labelledby="top-picks" tabindex="0" style="border-top:none; border-radius: 0 0 var(--radius-sm) var(--radius-sm);">
-<p style="font-size:14px; color:#6b5d4d; margin: 0 0 12px 0;">Start with the <a class="tool-link" href="#student-offers">free student offers above</a>. The category picks below include an optional paid recommendation for when you know which tool you prefer.</p>
+<div class="standalone-block table-wrap" role="region" aria-labelledby="top-picks" tabindex="0">
+<p>Choose a category for a first project, costs and alternatives.</p>
 <table class="summary" aria-labelledby="top-picks">
 <thead>
 <tr>
   <th scope="col">Category</th>
-  <th scope="col">Top Pick</th>
-  <th scope="col">Why It's Great</th>
+  <th scope="col">Start with</th>
+  <th scope="col">What to try</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <th scope="row"><a href="#general-ai">General-Purpose AI (chat)</a></th>
-  <td><a class="tool-link" href="https://gemini.google.com" target="_blank">Google Gemini</a></td>
-  <td>Free through SCU, private under the campus agreement, good enough for chat</td>
-</tr>
-<tr class="row-pick">
-  <th scope="row"><a href="#agentic">Agentic AI &amp; Code</a><br><span class="pay-badge">Optional paid pick</span></th>
-  <td><a class="tool-link" href="https://claude.ai" target="_blank">Claude</a> <span style="color:var(--text-muted);">($20/mo)</span></td>
-  <td>Claude Cowork and Claude Code for multi-step work. Try the free student offers first; Google Antigravity also has a free tier.</td>
+  <th scope="row"><a href="#general-ai">General AI chat</a></th>
+  <td><a class="tool-link" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Gemini</a></td>
+  <td>Practice explaining a concept with your SCU account.</td>
 </tr>
 <tr>
-  <th scope="row"><a href="#design">Visual Design / UI</a></th>
-  <td><a class="tool-link" href="https://www.figma.com/education/" target="_blank">Figma</a></td>
-  <td>Industry standard for design, free Pro plan for students</td>
+  <th scope="row"><a href="#agentic">Agents &amp; code</a></th>
+  <td><a class="tool-link" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer">Antigravity</a></td>
+  <td>Build and test a small project for free. Claude Pro is our paid pick for working across files.</td>
 </tr>
 <tr>
-  <th scope="row"><a href="#image">Image Generation</a></th>
-  <td><a class="tool-link" href="https://gemini.google.com" target="_blank">Google Gemini</a></td>
-  <td>Best-in-class image gen, and it works on your SCU account</td>
+  <th scope="row"><a href="#design">Visual design</a></th>
+  <td><a class="tool-link" href="https://www.figma.com/education/" target="_blank" rel="noopener noreferrer">Figma</a></td>
+  <td>Prototype a screen and test it with a classmate.</td>
+</tr>
+<tr>
+  <th scope="row"><a href="#image">Images</a></th>
+  <td><a class="tool-link" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Gemini</a></td>
+  <td>Sketch a poster or edit an image you own.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#research">Research</a></th>
-  <td><a class="tool-link" href="https://notebooklm.google" target="_blank">Gemini Notebook</a></td>
-  <td>Free through SCU and excellent on your own sources</td>
+  <td><a class="tool-link" href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer">Gemini Notebook</a></td>
+  <td>Compare the evidence in two readings.</td>
 </tr>
 <tr>
-  <th scope="row"><a href="#data-science">Data Science</a></th>
-  <td><a class="tool-link" href="https://colab.research.google.com" target="_blank">Google Colab</a></td>
-  <td>Free GPU access and AI coding help in your browser</td>
+  <th scope="row"><a href="#data-science">Data science</a></th>
+  <td><a class="tool-link" href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Google Colab</a></td>
+  <td>Turn a CSV into a chart with Python in your browser.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#presentations">Presentations</a></th>
-  <td><a class="tool-link" href="https://gamma.app" target="_blank">Gamma</a></td>
-  <td>Describe your topic, get a polished deck in seconds</td>
+  <td><a class="tool-link" href="https://gamma.app/" target="_blank" rel="noopener noreferrer">Gamma</a></td>
+  <td>Turn your outline into a short deck, then export it for group edits.</td>
 </tr>
 <tr>
-  <th scope="row"><a href="#nocode">No-Code App Building</a></th>
-  <td><a class="tool-link" href="https://bolt.new" target="_blank">Bolt.new</a></td>
-  <td>Build and deploy a full web app from a text description</td>
+  <th scope="row"><a href="#nocode">No-code apps</a></th>
+  <td><a class="tool-link" href="https://bolt.new/" target="_blank" rel="noopener noreferrer">Bolt.new</a></td>
+  <td>Build a clickable web app from a description.</td>
 </tr>
 <tr>
-  <th scope="row"><a href="#video">Video / Animation</a></th>
-  <td style="color:#7a6520;">Pending review</td>
-  <td style="color:#7a6520;">We're still evaluating tools in this space</td>
+  <th scope="row"><a href="#video">Video</a></th>
+  <td><a class="tool-link" href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">CapCut</a></td>
+  <td>Cut a short clip and test the export before editing the rest.</td>
 </tr>
 <tr>
-  <th scope="row"><a href="#audio">Audio / Music</a></th>
-  <td style="color:#7a6520;">Pending review</td>
-  <td style="color:#7a6520;">We're still evaluating tools in this space</td>
+  <th scope="row"><a href="#audio">Audio &amp; music</a></th>
+  <td><a class="tool-link" href="https://elevenlabs.io/students" target="_blank" rel="noopener noreferrer">ElevenLabs</a> / <a class="tool-link" href="https://suno.com/" target="_blank" rel="noopener noreferrer">Suno</a></td>
+  <td>Narrate a demo or sketch a song. Suno Free has no included song downloads.</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<!-- TWO MODES: CHATBOT VS HARNESS -->
+<!-- CHAT AND AGENTS -->
 
-<h2 class="standalone-heading" id="modes">Two Modes: Chatbot vs. Harness</h2>
-<div class="standalone-block" style="border-top:none; border-radius: 0 0 var(--radius-sm) var(--radius-sm);">
-
-<p>One distinction cuts across every category above, and it explains why the agentic row is the only one we suggest paying for. The same vendors ship their models in two very different wrappers, and the wrapper matters more than the model.</p>
-
+<h2 class="standalone-heading" id="modes">When to Chat and When to Use an Agent</h2>
+<div class="standalone-block">
+<p>Suppose you have a spreadsheet of bus trips and want to show how long the typical trip takes. You can approach the same question two ways.</p>
 <div class="mode-grid">
   <div class="mode-card">
-    <div class="mode-label">Mode 1</div>
-    <h3>The chatbot</h3>
-    <p>A text box in a browser tab. You type, it replies. It cannot see the files on your laptop, run your code, open your other apps, or check whether its own answer actually worked. Everything crosses the boundary by copy and paste, and you are the one doing the copying.</p>
-    <p class="examples"><strong>Examples:</strong> gemini.google.com, chatgpt.com, claude.ai in a browser.</p>
+    <div class="mode-label">Chat</div>
+    <h3>Work through an idea</h3>
+    <p>“A few trips took two hours. Should I report the mean or the median? Show me how those trips affect each one.”</p>
+    <p class="examples">Start here when you want to understand a choice. Many chats can also analyze an uploaded file or run code.</p>
   </div>
   <div class="mode-card harness">
-    <div class="mode-label">Mode 2</div>
-    <h3>The harness (agentic AI)</h3>
-    <p>The same model, wrapped in a program that hands it real tools: read and write files in a folder you choose, run commands, browse the web, call APIs, and keep going until the task is done. You describe an outcome, and it plans, acts, checks its own work, and retries when it fails.</p>
-    <p class="examples"><strong>Examples:</strong> Claude Code, Claude Cowork in Claude Desktop, Codex in the ChatGPT desktop app, Google Antigravity, Cursor.</p>
+    <div class="mode-label">Agent</div>
+    <h3>Delegate a task</h3>
+    <p>“Combine the three public CSVs in this folder. Show me rows with missing times. Save a chart of median trip time by route and leave the originals alone.”</p>
+    <p class="examples">An agent can work across files, run checks and revise its work. Recalculate one route yourself before using the chart.</p>
   </div>
 </div>
+<p>One app can do both. The important question is what you let it read and change. The software that gives an AI model tools and manages its work is sometimes called a <strong>harness</strong>.</p>
 
-<p><strong>Why the distinction matters:</strong> a chatbot writes you a script. A harness writes the script, runs it against your actual data, reads the error message, fixes the bug, reruns it, and hands you the finished chart. For anything that touches more than one file or takes more than one step, this is not an incremental upgrade. It is a different category of tool, and it is how most professional work with AI is now done.</p>
-
-<div class="table-wrap" role="region" aria-label="Chatbot and harness comparison" tabindex="0">
-<table class="compare" aria-labelledby="modes">
-<thead>
-<tr>
-  <th scope="col">Feature</th>
-  <th scope="col">Chatbot</th>
-  <th scope="col">Harness</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <th scope="row">Where it runs</th>
-  <td>A browser tab</td>
-  <td>On your computer, or in a sandbox it controls</td>
-</tr>
-<tr>
-  <th scope="row">Sees your files</th>
-  <td>Only what you paste or upload</td>
-  <td>Yes, in a folder you point it at</td>
-</tr>
-<tr>
-  <th scope="row">Runs code and commands</th>
-  <td>No, or only in a walled-off snippet runner</td>
-  <td>Yes, including tests, scripts, and installs</td>
-</tr>
-<tr>
-  <th scope="row">Multi-step work</th>
-  <td>You drive every step</td>
-  <td>It plans, acts, checks, and retries on its own</td>
-</tr>
-<tr>
-  <th scope="row">Best for</th>
-  <td>Questions, drafting, explaining, brainstorming</td>
-  <td>Refactors, data cleaning, analysis, whole projects</td>
-</tr>
-<tr>
-  <th scope="row">Main risk</th>
-  <td>Confident wrong answers</td>
-  <td>Confident wrong answers that also change your files</td>
-</tr>
-<tr>
-  <th scope="row">Provided by SCU</th>
-  <td>Yes</td>
-  <td><strong>No</strong></td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<h3>What SCU provides today</h3>
-
+<h3 id="campus-access">What your SCU account covers</h3>
 <div class="scu-box">
-<p>Through the campus agreement with Google, SCU students, faculty, and staff get two tools when they sign in with their SCU account:</p>
-<ul>
-  <li><strong>Google Gemini</strong> at <a class="tool-link" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">gemini.google.com</a></li>
-  <li><strong>Gemini Notebook</strong>, formerly NotebookLM, at <a class="tool-link" href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer">notebooklm.google.com</a></li>
-</ul>
-<p>The campus agreement is a real benefit: your prompts and uploads are not reviewed by humans and are not used to train Google's models. Per the <a class="tool-link" href="https://libguides.scu.edu/generativeai/google" target="_blank" rel="noopener noreferrer">SCU Library guide</a>, most users are capped at roughly 1,000 Gemini queries per month. <strong>Image generation is included</strong> and works normally on an SCU account. (SCU's two library guides disagree on this point: the <a class="tool-link" href="https://libguides.scu.edu/genAI-resources-faculty/gemini-notebooklm" target="_blank" rel="noopener noreferrer">faculty guide</a> confirms image generation is part of the campus subscription, while the student-facing page still carries an older note saying it is not. The faculty guide matches what the product actually does.)</p>
+<p><a href="https://www.scu.edu/ai-resources/ai-tools/" target="_blank" rel="noopener noreferrer">SCU’s AI tools directory</a> lists Gemini, Gemini Notebook and Zoom AI Companion for all users. You can use Gemini for images as well as chat. Some features inside Gmail, Slides and other apps depend on your license.</p>
+<p><strong>Access to Gemini Pro and Claude Enterprise is limited.</strong> SCU’s <a href="https://docs.google.com/forms/d/e/1FAIpQLSe0JgG3nEZwGvWj9mR91Q_0ZBr8wqnIlXK8rZcbxmUdXxHnCQ/viewform" target="_blank" rel="noopener noreferrer">license request form</a> asks for department budget information. On December 30, 2026, the form listed no available Claude seats. Ask your department about eligibility before planning a project around either license.</p>
 </div>
-
-<h3>What SCU does not provide</h3>
-
-<div class="scu-box gap">
-<p>Both campus tools are browser chatbots. As of September 2026, SCU does not license any agentic tool for students, faculty, or staff. In practice that means:</p>
-<ul>
-  <li>No campus <strong>Claude for Education</strong>, so no university-provided Claude Code, Claude Cowork, or Claude Desktop</li>
-  <li>No campus <strong>ChatGPT Edu</strong>, which is the tier where OpenAI's workspace agents live</li>
-  <li>No university-provided <strong>GitHub Copilot</strong> seats, though students can get Copilot free directly from GitHub with student verification</li>
-  <li><strong>Google Antigravity</strong>, Google's own agentic development platform, is not provisioned through SCU accounts; it is an admin-enabled Workspace service, and students we have talked to sign in with personal Google accounts instead</li>
-</ul>
-<p>The result is a real gap, and it is the most consequential one on this page. The campus chatbots are good and genuinely free, but the mode of work that industry now takes for granted is the one students, faculty, and staff have to fund themselves. We think that is worth naming plainly, and we would genuinely like to be wrong: if SCU has licensed something we have missed, email us and we will update this page the same week.</p>
-</div>
-
-<p style="margin-bottom:0;"><strong>Want one anyway?</strong> <a class="tool-link" href="#agentic">Section 2</a> covers which harnesses are free, which are worth paying for, and how to use them safely.</p>
-
+<p>A student discount on a personal account comes with the provider’s own terms. Check the <a href="#notes">coursework and privacy guidance</a> before you upload files or connect an account.</p>
 </div>
 
 <!-- 1. GENERAL-PURPOSE AI ASSISTANT -->
 
 <h2 class="cat-heading" id="general-ai"><span class="cat-num">1.</span> General-Purpose AI Assistant (Chat)</h2>
 <div class="category-block">
-
-<p style="font-size:0.875rem; color:var(--text-muted); border-bottom:1px solid var(--bg-alt); padding-bottom:10px;">This category is about the assistant you talk to: asking questions, drafting, explaining, thinking out loud. The agentic versions of these same three products are in <a class="tool-link" href="#agentic">section 2</a>.</p>
-
 <div class="top-pick">
   <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://gemini.google.com" target="_blank">Google Gemini</a> <span class="price-tag free">FREE for SCU students</span></div>
+  <div class="tool-name"><a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Google Gemini</a> <span class="price-tag free">Included with SCU</span></div>
 </div>
-
-<p><strong>What it does:</strong> Google's AI assistant. Ask questions, draft and edit text, summarize documents, work through problems, and generate images. Sign in at <a href="https://gemini.google.com" target="_blank">gemini.google.com</a> with your SCU account.</p>
-
-<p><strong>Why it's the top pick:</strong> Because SCU already pays for it, and for ordinary chat it is genuinely good enough. Paying $20/mo for a marginally better chatbot is the most common way students waste money on AI. Gemini through your SCU account gets you three things the free consumer tiers do not: the campus data agreement (your prompts are not human-reviewed and not used to train Google's models), image generation included, and integration in Docs, Slides, Sheets, and Gmail, where much of your coursework already lives.</p>
-
-<p><strong>Student access:</strong> Free, no signup beyond your SCU login. Gemini Notebook (see <a class="tool-link" href="#research">section 5</a>) comes with the same agreement and is the better tool when you are working from your own sources.</p>
-
-<p><strong>Limitations:</strong> Most SCU users are capped at roughly 1,000 queries per month, shared across chat and image generation. More importantly, it is chat only. There is no harness, and Google's agentic tooling is not provisioned through SCU accounts, which is what <a class="tool-link" href="#agentic">section 2</a> is about.</p>
-
-<p class="no-cc">No credit card required. Use your SCU Google account.</p>
-
+<p>Sign in with your SCU account to brainstorm, practice a language or work through a problem. For exam prep, try asking Gemini to quiz you one question at a time and wait for your answer before offering a hint.</p>
+<p>We’d start here before paying for chat. Check <a href="https://support.google.com/gemini/answer/14620100?co=DASHER._Family%3DEducation&amp;hl=en" target="_blank" rel="noopener noreferrer">Google’s education account limits</a> if a feature is missing or you reach a cap.</p>
 <div class="alt-tool">
 <h3>Also Consider</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://claude.ai" target="_blank">Claude</a></strong> <span class="price-tag free">FREE tier</span> - Anthropic's assistant, and the best of the three judged purely on writing and reasoning quality. The free plan includes artifacts (live previews of code, documents, and diagrams that render as Claude writes them), projects, memory across conversations, web search, and connectors into Gmail, Calendar, Slack, GitHub, and Figma. Worth having open alongside Gemini for anything where the quality of the prose or the argument matters. Claude is also our top pick in <a class="tool-link" href="#agentic">section 2</a>, where its paid harness products live.</li>
-  <li><strong><a class="tool-link" href="https://chatgpt.com" target="_blank">ChatGPT</a></strong> <span class="price-tag free">FREE tier</span> - OpenAI's assistant for chat, writing, images, and work with files. The desktop app brings Chat, Work, and Codex together. <span data-offer-expires="2026-10-31"><strong>Eligible U.S. students can claim four free months of Plus by October 31, 2026</strong>; see the <a class="tool-link" href="#student-offers">student offers</a> for verification and renewal terms.</span></li>
+  <li><strong><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Claude</a></strong> is a good second reader. Ask it to identify the weakest claim in your draft and explain what evidence would help. The <a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">free plan</a> includes web search, file creation and code execution.</li>
+  <li><strong><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a></strong> can explain a chart, work with files and generate images. The <a href="https://chatgpt.com/pricing/" target="_blank" rel="noopener noreferrer">free plan</a> has usage limits. See <a href="#what-changed">what changed</a> if you verified for the fall Plus offer.</li>
 </ul>
 </div>
-
-<div class="note">
-<strong>Recommendation:</strong> Use Gemini on your SCU account as your default chatbot, because it is free, private under the campus agreement, and already inside the apps you write in. Keep Claude's free tier open for writing and reasoning you care about. <strong>Do not pay for a chatbot.</strong> If you are going to spend money on AI, spend it on a harness instead: that is <a class="tool-link" href="#agentic">section 2</a>, and it is the single upgrade that changes what you can actually do.
-</div>
+<div class="note"><strong>Working from assigned readings?</strong> Try <a href="#research">Gemini Notebook</a> so you can trace a claim back to a specific passage.</div>
 </div>
 
 <!-- 2. AGENTIC AI AND CODE -->
 
-<h2 class="cat-heading" id="agentic"><span class="cat-num">2.</span> Agentic AI (Harnesses) &amp; Code Generation</h2>
+<h2 class="cat-heading" id="agentic"><span class="cat-num">2.</span> AI Agents &amp; Code Generation</h2>
 <div class="category-block">
-
-<p style="font-size:0.875rem; color:var(--text-muted); border-bottom:1px solid var(--bg-alt); padding-bottom:10px;">The same vendors as section 1, in their agentic form: given a folder and a goal, these tools act on their own. See <a class="tool-link" href="#modes">Two Modes</a> if that distinction is new to you. SCU provides nothing in this category.</p>
-
-<h3>Try free access before choosing a subscription</h3>
-
-<div class="scu-box buy">
-<p><strong>Start with the <a class="tool-link" href="#student-offers">student offers</a>.</strong> They give you time to try tools that can work with files and complete multi-step tasks. Choose a paid plan later if it fits your work and budget.</p>
-<p>Here are three options to compare:</p>
-<ul>
-  <li><strong>Claude Pro</strong>, $20/mo or $17/mo annual - <strong>our optional paid pick.</strong> Includes Claude Cowork and Claude Code for non-coding and coding tasks.</li>
-  <li><strong>Google AI Pro</strong>, $19.99/mo. <span data-offer-expires="2026-12-31">Eligible U.S. college students can claim <a class="tool-link" href="#student-offers">12 free months by December 31, 2026</a>.</span> Includes expanded Antigravity limits, Deep Research, and expanded Gemini Notebook on a personal account.</li>
-  <li><strong>ChatGPT Plus</strong>, $20/mo, includes Work and Codex. <span data-offer-expires="2026-10-31">Eligible U.S. students can <a class="tool-link" href="#student-offers">claim four free months by October 31, 2026</a>.</span> The separate $100 Codex student credit offer is also worth checking.</li>
-</ul>
-<p><strong>If you cannot spend anything:</strong> Google Antigravity is free for individuals and bundles Gemini 3 Pro, so you can work in harness mode today at no cost. It is a real harness, not a demo. Start there, and upgrade only once you know which one you reach for.</p>
+<div class="top-pick">
+  <div class="label">Free starting point</div>
+  <div class="tool-name"><a href="https://antigravity.google/" target="_blank" rel="noopener noreferrer">Google Antigravity</a> <span class="price-tag free">Weekly free allowance</span></div>
 </div>
-
-
+<p>Give the agent a small project folder. Ask it to make a study timer that counts down from 25 minutes, then test what happens if you pause it twice. Ask for a list of the files it changed and run the timer yourself.</p>
+<p>Use a personal Google account for the <a href="https://antigravity.google/pricing/" target="_blank" rel="noopener noreferrer">individual free plan</a>. School accounts depend on <a href="https://antigravity.google/docs/workspace/" target="_blank" rel="noopener noreferrer">administrator settings</a>. A promotional Google AI plan can have different limits from a paid subscription.</p>
 
 <div class="top-pick">
-  <div class="label">Optional Paid Pick</div>
-  <div class="tool-name"><a href="https://claude.ai" target="_blank">Claude</a> (Claude Cowork and Claude Code) <span class="price-tag paid">Requires Claude Pro, $20/mo</span></div>
+  <div class="label">Optional paid pick</div>
+  <div class="tool-name"><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude Pro</a> <span class="price-tag paid">$20/month or $200/year</span></div>
 </div>
-
-<p><strong>What it does:</strong> Claude Pro turns the Claude app into a harness. Two products matter most here, and they cover different people:</p>
-<ul>
-  <li><strong>Claude Cowork</strong> is the version with a normal graphical interface, built for people who do not live in a terminal. Point it at a folder, describe multi-step work in plain language, and it reads, creates, and edits files on its own in a sandboxed environment. Available on macOS and Windows through the Claude desktop app since April 2026. <strong>If you are not a programmer, this is the easiest way into agentic AI</strong>, and it is aimed at research, writing, and course prep rather than code.</li>
-  <li><strong>Claude Code</strong> is the terminal version, and the current industry standard for agentic coding. Give it a task in plain language and it reads your codebase, edits files, runs tests, and commits. Strongest on multi-file refactors, debugging, and building features across a whole project.</li>
-</ul>
-<p>The same subscription also includes Claude Design (visual and slide work) and Claude Science.</p>
-
-<p><strong>Why you might choose it:</strong> Claude Cowork offers a graphical interface for research, writing, and other work with files; Claude Code is aimed at coding. Try your free options first, then compare which interface and workflow suit you.</p>
-
-<p><strong>Student access:</strong> <span class="changed">Changed</span> Claude Code and Claude Cowork are no longer on the free tier; both require Pro, at $20/mo monthly or $17/mo billed annually. Anthropic runs <a class="tool-link" href="https://www.anthropic.com/education" target="_blank">Claude for Education</a>, which gives free access to everyone at participating universities, but SCU is not a participant as of September 2026, and there is no individual student discount.</p>
-
-<p><strong>Limitations:</strong> Claude Pro costs money. All its harness products draw from the same usage pool as chat, so a heavy session eats your allowance.</p>
-
-<div class="top-pick" style="background:var(--bg-cta); border-left-color:var(--cta-bg); margin-top:16px;">
-  <div class="label" style="color:var(--cta-bg);">Best Free Option</div>
-  <div class="tool-name"><a href="https://antigravity.google" target="_blank">Google Antigravity</a> <span class="price-tag free">FREE for individuals</span></div>
-</div>
-
-<p><strong>What it does:</strong> Google's agentic development platform, and the umbrella for its developer AI tooling. An editor built around agents rather than autocomplete: describe an outcome, and agents plan the work, edit files across your project, run commands, and report back on what they changed. Multiple models supported, with Gemini 3 Pro as the default.</p>
-
-<p><strong>Why we recommend it:</strong> It is the most capable harness a student can use without paying anything, and it is a real one rather than a limited trial. Cross-platform on macOS, Windows, and Linux, with generous rate limits on a frontier model. If money is the constraint, start here and do not feel you are getting a toy.</p>
-
-<p><strong>Student access:</strong> Free with a personal Google account. Antigravity is not provisioned through SCU accounts and Workspace sign-in is inconsistent, so use a personal Google account. <span data-offer-expires="2026-12-31">Claiming the free 12-month Google AI Pro student offer (see <a class="tool-link" href="#student-offers">student opportunities</a>) raises your Antigravity rate limits.</span></p>
-
-<p><strong>Limitations:</strong> Moving fast, so expect rough edges and shifting limits. It is developer-shaped: unlike Claude Cowork, it assumes you are working on code. <span class="changed">Changed</span> Google retired the standalone Gemini CLI for individuals on June 18, 2026 and folded it into Antigravity CLI, so older tutorials are out of date.</p>
-
-<p class="no-cc">No credit card required.</p>
+<p>We like <a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork" target="_blank" rel="noopener noreferrer">Claude Cowork</a> for tasks like turning a folder of public reports into a comparison table. To work with files on your computer, keep the desktop app open and connected. For a code project, Claude Code can edit several files and run tests.</p>
+<p>Try the free options first. If you’re mainly making slides or mockups, Claude Design is already in the free plan.</p>
 
 <div class="alt-tool">
 <h3>Also Consider</h3>
 <ul>
-  <li id="adal"><strong><a class="tool-link" href="https://docs.sylph.ai/getting-started/desktop-app/" target="_blank" rel="noopener noreferrer">AdaL Desktop</a></strong> <span class="price-tag edu">Desktop preview</span> - An AI agent with a graphical interface for working with files in a project folder, running code, and creating media, including narrated videos. Available for Apple Silicon Macs, Windows, and Linux; Intel Macs are not supported. <strong>SCU student offer:</strong> AdaL has offered six months free with an <code>scu.edu</code> email, with an extension to 12 months for students who share feedback. Claim instructions, included usage, payment requirements, and renewal terms have not yet been confirmed. This is separate from AdaL's <a class="tool-link" href="https://adalagent.ai/education" target="_blank" rel="noopener noreferrer">public student program</a>.</li>
-  <li><strong><a class="tool-link" href="https://cursor.com" target="_blank">Cursor</a></strong> <span class="price-tag free">Hobby tier free</span> / <span class="price-tag gone">Student plan discontinued</span> - A VS Code fork with AI built into the editor: completions, chat, and agent mode for multi-file changes. <span class="changed">Changed</span> <strong>The free year of Cursor Pro for students ended on June 25, 2026.</strong> Cursor cited fraud in the verification program. Students who already redeemed it keep their rate until the plan expires; new sign-ups are not accepted. What remains: the free Hobby plan with limited agent requests, discounts and credits distributed at on-campus and online events, and a credit-request form for master's students, PhD students, researchers, and educators. Pro is $20/mo.</li>
-  <li><strong><a class="tool-link" href="https://github.com/features/copilot" target="_blank">GitHub Copilot</a></strong> <span class="price-tag free">Free tier</span> / <span class="price-tag edu">FREE Student plan, sign-ups open</span> - AI pair programmer as an extension in VS Code, JetBrains, and other IDEs. <span class="changed">Changed</span> A confusing year worth summarizing. GitHub paused new Student, Pro, and Pro+ sign-ups on April 20, 2026, then <strong>reopened them effective June 16, 2026</strong>, so the Student plan is available again. If you were turned away in the spring, apply again. Two lasting changes: Auto model selection is now the only option on Free and Student plans, so you cannot pick Claude or GPT models directly; and all Copilot plans moved to usage-based billing, with Student receiving a monthly allowance of AI credits. Copilot Free, open to anyone, gives 2,000 completions per month plus limited chat. The rest of the <a href="https://education.github.com/pack" target="_blank">Student Developer Pack</a> (JetBrains, Azure credits, and more) was never affected.</li>
-  <li><strong><a class="tool-link" href="https://developers.openai.com/codex/" target="_blank">OpenAI Codex</a></strong> <span class="price-tag free">FREE tier + student credits</span> - OpenAI's coding agent, available in the CLI, IDE, and ChatGPT desktop app. Eligible students can claim <a class="tool-link" href="https://developers.openai.com/community/students" target="_blank" rel="noopener noreferrer">$100 in Codex credits</a>, including on a free ChatGPT account. Credits expire 12 months after they are granted.</li>
+  <li><strong><a href="https://chatgpt.com/codex/" target="_blank" rel="noopener noreferrer">OpenAI Codex</a></strong> can trace an error through a project, propose a fix and test it. ChatGPT Free includes limited desktop use. Check the <a href="#student-offers">$100 student credit</a> before upgrading. For documents, try the Work tab in the ChatGPT desktop app.</li>
+  <li><strong><a href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer">GitHub Copilot</a></strong> suggests code as you type. <a href="https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing" target="_blank" rel="noopener noreferrer">Copilot Student</a> includes unlimited code completions, a monthly allowance of AI credits and automatic model selection. See the <a href="https://education.github.com/pack" target="_blank" rel="noopener noreferrer">Student Developer Pack</a> for more tools.</li>
+  <li><strong><a href="https://grok.com/news/cursor-is-now-grok-build" target="_blank" rel="noopener noreferrer">Grok Build</a></strong> is the new name for Cursor. If a tutorial mentions Cursor, look for the Grok Build desktop app. <a href="https://docs.grok.com/build/agents-window/models-and-pricing" target="_blank" rel="noopener noreferrer">Free access</a> includes limited Agent and Chat use.</li>
+  <li id="adal"><strong><a href="https://adalagent.ai/docs/install" target="_blank" rel="noopener noreferrer">AdaL Desktop</a></strong> can help make a narrated demo. Its <a href="https://adalagent.ai/education" target="_blank" rel="noopener noreferrer">public student program</a> offers 50% off paid plans for 12 months. Our <a href="data-to-chart-and-narrated-video.html">December 4 workshop</a> had a separate six-month SCU offer that required a form and payment details. If you claimed it, check your renewal date. It converts to a paid plan unless you cancel.</li>
 </ul>
 </div>
-
-<div class="note">
-<strong>Use a harness carefully.</strong> It runs commands and edits files on your actual machine. Point it at a specific project folder rather than your home directory, keep your work in git so you can undo anything, and read the changes before you commit them. Per SCU guidance, do not put internal, sensitive, or restricted university data into any AI tool, harness or chatbot.
-</div>
-
-<div class="note">
-<strong>Recommendation:</strong> Try a tool that can do multi-step work with your files. Start with the <a class="tool-link" href="#student-offers">free student opportunities</a>, including ChatGPT Work, Codex credits, and Copilot Student. Google Antigravity also has a free tier. Claude Pro is an optional paid choice once you know which workflow you prefer.
-</div>
+<div class="note"><strong>Keep a way back.</strong> Work on a copy or save a version in Git. Give the agent just the project folder. Review changes before you commit, publish or share anything.</div>
 </div>
 
 <!-- 3. VISUAL DESIGN / UI/UX -->
 
 <h2 class="cat-heading" id="design"><span class="cat-num">3.</span> Visual Design / UI/UX</h2>
 <div class="category-block">
-
 <div class="top-pick">
   <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://www.figma.com" target="_blank">Figma</a> (Education Plan) <span class="price-tag free">FREE for higher ed students</span></div>
+  <div class="tool-name"><a href="https://www.figma.com/education/" target="_blank" rel="noopener noreferrer">Figma for Education</a> <span class="price-tag free">Free for verified students</span></div>
 </div>
-
-<p><strong>What it does:</strong> Industry-standard design tool for UI/UX, prototyping, and collaboration. The AI features include Figma Make (generates working UI from text prompts), Figma Sites, auto-layout suggestions, and AI-powered asset search.</p>
-
-<p><strong>Student access:</strong> Higher education students still get the full Professional plan free, verified via <a href="https://www.figma.com/education/" target="_blank">figma.com/education</a>. This includes 3,000 AI credits per month, unlimited files, design systems, branching, FigJam, and collaboration features. This is one of the few student offers in this guide that has not been cut back in 2026.</p>
-
-<p><strong>Limitations:</strong> AI use draws from 3,000 credits per month. Higher education access includes the agent in Figma Design, but editor visual search is unavailable on the Education plan. See <a href="https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education" target="_blank" rel="noopener noreferrer">Figma's Education documentation</a> for current access and limits.</p>
-
-<p class="no-cc">No credit card required.</p>
-
+<p>Use Figma Make to sketch two versions of an event signup screen. Give a classmate a simple task, like finding the event location. Watch where they tap first, then revise the design.</p>
+<p>Verified college students get the <a href="https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education-eligibility-application-and-verification" target="_blank" rel="noopener noreferrer">Professional plan</a> on an Education team. Student verification lasts a year. <a href="https://help.figma.com/hc/en-us/articles/37611757713431-AI-credits-on-the-Education-plan" target="_blank" rel="noopener noreferrer">AI credits</a> refresh monthly and vary by region. Open the main menu in a Figma file to check your balance.</p>
 <div class="alt-tool">
 <h3>Also Consider</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://www.canva.com/for-campus/" target="_blank">Canva</a></strong> <span class="price-tag edu">Free only if SCU buys Canva Campus</span> - All-in-one design platform with AI features including Magic Write, Magic Animate, and image generation. Not a UI/UX prototyping tool like Figma, but excellent for social graphics, posters, presentations, and marketing materials. <span class="changed">Changed</span> Worth being precise here: university students are <em>not</em> eligible for the free Canva for Education plan that K-12 gets. Free premium seats come only through Canva Campus, which the institution has to purchase. Absent that, you are on Canva Free. Check with SCU IT before assuming you have premium access.</li>
-  <li><strong><a class="tool-link" href="https://claude.ai" target="_blank">Claude Design</a></strong> <span class="price-tag paid">Requires Claude Pro, $20/mo</span> - Anthropic's visual creation tool, released in April 2026. Generate designs, prototypes, slides, and marketing assets from prompts, refine them with inline comments and adjustment sliders, and export to Canva, PDF, PPTX, or HTML. Not a Figma replacement for production UI work, but fast for one-off visual deliverables.</li>
+  <li><strong><a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Canva Free</a></strong> works well for posters and social graphics. Premium features through <a href="https://www.canva.com/higher-education/" target="_blank" rel="noopener noreferrer">Canva for Campus</a> depend on university participation.</li>
+  <li><strong><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude Design</a></strong> is included on Free. Try it for a quick mockup when you want to explore a layout before building the full prototype.</li>
 </ul>
-</div>
-
-<div class="note">
-<strong>Recommendation:</strong> Figma is the clear winner for UI/UX design and prototyping, and SCU HCI and design students are likely already using it. Use Canva for quick marketing materials and posters if SCU provides Campus access; otherwise the free tier is still serviceable. Claude Design is worth a look if you already pay for Claude Pro.
 </div>
 </div>
 
@@ -778,265 +596,172 @@
 
 <h2 class="cat-heading" id="image"><span class="cat-num">4.</span> Image Generation</h2>
 <div class="category-block">
-
 <div class="top-pick">
   <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://gemini.google.com" target="_blank">Google Gemini</a> (Nano Banana) <span class="price-tag edu" data-offer-expires="2026-12-31">FREE 12-month student offer, personal account</span></div>
+  <div class="tool-name"><a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Google Gemini</a> <span class="price-tag free">Included with SCU</span></div>
 </div>
-
-<p><strong>What it does:</strong> Google's image generation models, marketed as Nano Banana, generate and edit images directly inside Gemini. Highly realistic output, unusually good text rendering inside images, inpainting and style transfer, upscaling, and the ability to use live web search to inform what it draws.</p>
-
-<p><strong>SCU student access:</strong> Sign in at <a href="https://gemini.google.com" target="_blank">gemini.google.com</a> with your SCU account and image generation works normally, covered by the campus data agreement. SCU's own <a class="tool-link" href="https://libguides.scu.edu/genAI-resources-faculty/gemini-notebooklm" target="_blank">faculty library guide</a> confirms image generation is part of the campus subscription. (The student-facing library page still carries an older note saying otherwise. Disregard it.)</p>
-
-<p data-offer-expires="2026-12-31"><strong>If you need more volume:</strong> eligible U.S. college students aged 18 and over can claim a <strong>free 12-month Google AI Pro subscription by December 31, 2026</strong> at <a href="https://gemini.google/students/" target="_blank">gemini.google/students</a>. It adds expanded generation limits along with Deep Research, expanded Gemini Notebook, and 5 TB of storage. You verify with your SCU email through SheerID, but <strong>the subscription itself has to sit on a personal Google account</strong>; Google excludes school-issued accounts from this offer.</p>
-
-<p data-offer-expires="2026-12-31"><strong>Watch the renewal.</strong> <span class="cc-req">The student offer requires a valid payment method at sign-up and auto-renews at $19.99/mo when the free year ends.</span> Put a calendar reminder before your own free year ends.</p>
-
-<p><strong>Limitations:</strong> Generation volume depends on your tier, and your SCU account's roughly 1,000 monthly queries are shared across chat and image generation. If the student offer does not fit your situation, Google AI Plus is a cheaper paid alternative with limited Nano Banana access.</p>
-
+<p><a href="https://www.scu.edu/ai-resources/ai-tools/" target="_blank" rel="noopener noreferrer">SCU includes image generation</a> with Gemini. For a club poster, describe the scene, colors and shape of the image. Ask for space at the top, then add the date, room and event name yourself in a design tool so they stay legible.</p>
 <div class="alt-tool">
 <h3>Also Consider</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://chatgpt.com" target="_blank">ChatGPT</a> (GPT Image)</strong> <span class="price-tag free">FREE tier</span> - Generate images from prompts inside ChatGPT, with usage limits depending on your plan. Plus is $20/month. <span data-offer-expires="2026-10-31">Eligible U.S. students can <a class="tool-link" href="#student-offers">claim four free months of Plus by October 31, 2026</a>.</span></li>
-  <li><strong><a class="tool-link" href="https://www.midjourney.com" target="_blank">Midjourney</a></strong> <span class="price-tag paid">$10/mo (Basic)</span> - Still widely regarded as producing the most aesthetically striking AI images. No free tier and no free trial. Basic ($10/mo) includes roughly 3.3 hours of fast GPU time, about 200 images. Annual billing takes 20% off. Best for students doing creative or artistic work who want the highest visual quality. No student discount.</li>
+  <li><strong><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a></strong> can create and revise an image in the same conversation. The free plan limits how many images you can make.</li>
+  <li><strong><a href="https://www.midjourney.com/" target="_blank" rel="noopener noreferrer">Midjourney</a></strong> is a paid option for exploring visual styles. Its <a href="https://docs.midjourney.com/hc/en-us/articles/27870399340173-Free-Trials" target="_blank" rel="noopener noreferrer">limited trial</a> is available through the niji · journey mobile app. The website and Discord require a subscription.</li>
 </ul>
 </div>
-
-<div class="note">
-<strong>Recommendation:</strong> Start with Gemini on your SCU account, since it is free and covered by the campus data agreement. <span data-offer-expires="2026-12-31">Claim the free 12-month AI Pro student offer if you need more volume, and set a reminder before it auto-renews.</span> ChatGPT's free image generation is also useful for quick experiments. Try those before choosing a paid image tool.
-</div>
+<div class="note"><strong>Before you publish</strong>, check names, dates and details. For a chart, map or scientific diagram, verify every label against the source.</div>
 </div>
 
 <!-- 5. RESEARCH -->
 
 <h2 class="cat-heading" id="research"><span class="cat-num">5.</span> Research</h2>
 <div class="category-block">
-
 <div class="top-pick">
   <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://notebooklm.google" target="_blank">Gemini Notebook</a> (formerly NotebookLM) <span class="price-tag free">FREE through SCU</span></div>
+  <div class="tool-name"><a href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer">Gemini Notebook</a> (formerly NotebookLM) <span class="price-tag free">Included with SCU</span></div>
 </div>
-
-<p><strong>What it does:</strong> Upload PDFs, Google Docs, websites, YouTube videos, and other sources, then ask questions across all of them at once. It synthesizes, summarizes, finds connections, builds mind maps and flashcards, and generates audio and video overviews of your material. Because it answers only from your sources, it hallucinates far less than open-web chat.</p>
-
-<p><strong>Why it's the top pick:</strong> <span class="changed">Changed</span> We moved this above Deep Research because it is the strongest research tool SCU actually provides. Sign in at <a href="https://notebooklm.google.com" target="_blank">notebooklm.google.com</a> with your SCU account and it is covered by the campus data agreement. For literature reviews, seminar reading, and lecture notes, that combination of free, private, and genuinely good is hard to beat. Note the rename: NotebookLM is now Gemini Notebook, and both names are still in circulation.</p>
-
-<p><strong>Free tier limits:</strong> 100 notebooks, 50 sources per notebook, 50 chat queries per day, 3 audio overviews and 3 video overviews per day, and 10 deep research queries per month. Each source can hold up to 500,000 words.</p>
-
-<p class="no-cc">No credit card required. Use your SCU Google account.</p>
-
+<p>Use your SCU account to bring together readings you have permission to share. Ask, “Where do these authors disagree? Give me one passage from each and explain how each author collected evidence.” Open the citations and read the surrounding paragraphs.</p>
+<p>You can also make flashcards, study guides and audio overviews. Usage depends on the sources and task. Check <a href="https://support.google.com/gemininotebook/answer/17670842?hl=en" target="_blank" rel="noopener noreferrer">Settings &rarr; Usage</a> for your current limits.</p>
 <div class="alt-tool">
-<h3>Also Consider</h3>
+<h3>For finding new sources</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://gemini.google.com" target="_blank">Gemini Deep Research</a></strong> <span class="price-tag edu" data-offer-expires="2026-12-31">Free 12-month student offer, personal account</span> - Give it a research question and it builds a research plan, searches dozens of sources, iterates through rounds of search and analysis, and produces a long-form, source-cited report. It automates work that would otherwise take hours. <span class="changed">Changed</span> Deep Research is <strong>not</strong> included in SCU's Workspace for Education plan; it requires Google AI Pro on a personal account. <span data-offer-expires="2026-12-31">Eligible students can claim 12 free months by December 31, 2026 at <a href="https://gemini.google/students/" target="_blank">gemini.google/students</a>, with the payment-method and auto-renewal terms noted above.</span> Queries take several minutes, so save it for substantial questions.</li>
-  <li><strong><a class="tool-link" href="https://www.perplexity.ai/students" target="_blank">Perplexity</a></strong> <span class="price-tag edu">Discounted Education Pro for students</span> - AI research engine that searches the web, synthesizes, and cites its sources. <span class="changed">Changed</span> The universal free-year student campaign ended in January 2026. What remains is a discounted Education Pro tier for verified students and educators, claimed via <a href="https://www.perplexity.ai/students" target="_blank">perplexity.ai/students</a> with SheerID verification, plus a referral program that earns free months. Perplexity does not publish the student rate on a page we can verify, and its Comet browser promotions appear and disappear, so check the price on the official student page at sign-up rather than trusting a coupon site (including this one). Excellent for fast, citation-backed lookups and fact-checking.</li>
-  <li><strong><a class="tool-link" href="https://claude.ai" target="_blank">Claude Research</a></strong> <span class="price-tag paid">Requires Claude Pro, $20/mo</span> - Claude's own multi-source research mode, included with Pro. A reasonable substitute for Deep Research if you already pay for Claude rather than Google.</li>
+  <li><strong><a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Gemini Deep Research</a></strong> proposes a plan, searches the web and produces a report with links. Google lists <a href="https://support.google.com/gemini/answer/14620100?co=DASHER._Family%3DEducation&amp;hl=en" target="_blank" rel="noopener noreferrer">limited access on education accounts</a>. Check your SCU account before buying a personal plan.</li>
+  <li><strong><a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">Perplexity</a></strong> is handy for a quick search with links. <a href="https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro" target="_blank" rel="noopener noreferrer">Education Pro</a> costs $10/month on monthly billing for verified students and educators. SheerID verification is required.</li>
+  <li><strong><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude Research</a></strong> can investigate a question across sources if you already have Pro. ChatGPT also includes limited <a href="https://chatgpt.com/pricing/" target="_blank" rel="noopener noreferrer">deep research on Free</a>.</li>
 </ul>
 </div>
-
-<div class="note">
-<strong>Recommendation:</strong> Use Gemini Notebook for anything built on documents you already have, which covers most coursework and literature review. Use Deep Research or Claude Research for open-ended questions that need comprehensive multi-source investigation. Use Perplexity for quick, cited lookups. Only Gemini Notebook is free through SCU; the other two need a personal subscription.
-</div>
+<div class="note"><strong>Check the evidence.</strong> Open the original article, confirm the author and date, and find the passage that supports your point. Cite the source you read and follow your course’s AI disclosure rules.</div>
 </div>
 
 <!-- 6. DATA SCIENCE -->
 
 <h2 class="cat-heading" id="data-science"><span class="cat-num">6.</span> Data Science</h2>
 <div class="category-block">
-
 <div class="top-pick">
   <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://colab.research.google.com" target="_blank">Google Colab</a> + Gemini <span class="price-tag free">FREE</span></div>
+  <div class="tool-name"><a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Google Colab</a> <span class="price-tag free">Free tier</span></div>
 </div>
-
-<p><strong>What it does:</strong> A cloud-based Jupyter notebook environment where you write and run Python with AI assistance. Gemini is built in to generate code, explain errors, and suggest analyses. Upload CSVs, connect to Google Sheets, create charts, run statistical analyses, and train models, all in the browser with no installation.</p>
-
-<p><strong>Free tier:</strong> Generous, with Gemini-powered code assistance, unlimited notebooks, and free GPU access (typically T4). Google does not publish a fixed GPU quota; in practice free users see roughly 15 to 30 GPU hours per week, and availability shifts with demand.</p>
-
-<p><strong>Limitations:</strong> Requires some Python comfort, though Gemini closes much of that gap. Sessions time out when idle and a free notebook runs for at most 12 hours. Neither a GPU nor a specific GPU model is guaranteed. Note also that this is close to harness mode inside a notebook, but it cannot touch files outside the notebook environment.</p>
-
-<p class="no-cc">No credit card required.</p>
-
+<p>Run Python in a browser notebook. Try a public CSV and ask Gemini to write one cell that counts missing values and another that draws a chart. Compare the counts with the original file before you interpret the plot.</p>
+<p><a href="https://research.google.com/colaboratory/faq.html" target="_blank" rel="noopener noreferrer">Colab’s free sessions</a> can run for up to 12 hours, but idle sessions can end sooner. GPU type and availability vary. Save your work as you go. Read the code before mounting Google Drive, since it can then access your Drive files.</p>
 <div class="alt-tool">
-<h3>Also Consider</h3>
+<h3>For a quick question without Python</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://claude.ai" target="_blank">Claude</a> (file upload, or Claude Cowork for bigger projects)</strong> <span class="price-tag free">FREE tier</span> - Upload CSVs and data files directly and Claude will analyze them, write code, and explain the statistics in plain language. Strong at interpreting messy datasets. For an analysis spanning many files, Claude Cowork on a Claude Pro plan is the better fit, since it can work through a whole folder rather than one upload at a time.</li>
-  <li><strong><a class="tool-link" href="https://julius.ai" target="_blank">Julius AI</a></strong> <span class="price-tag free">FREE: 15 messages/month</span> - Upload data and ask questions in plain language to get charts, statistics, and insights without coding. The free plan is very limited at 15 messages per month. <span class="changed">Changed</span> Julius has removed its published student discount documentation, though an institutional-code path reportedly still exists. Email their support from your SCU address before subscribing rather than assuming a student rate. Plus is $20/mo.</li>
+  <li><strong><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Claude</a></strong> can analyze a sample spreadsheet. Ask it to show its calculation and list any rows it left out.</li>
+  <li><strong><a href="https://julius.ai/pricing" target="_blank" rel="noopener noreferrer">Julius AI</a></strong> turns questions about a dataset into charts and tables. Its free credits refresh daily. The <a href="https://julius.ai/docs/faqs" target="_blank" rel="noopener noreferrer">current FAQ</a> says new student discounts are unavailable.</li>
 </ul>
-</div>
-
-<div class="note">
-<strong>Recommendation:</strong> Google Colab is the best free option for real data science work, and the built-in Gemini assistant makes it approachable while you are still learning Python. For quick, no-code data questions, Claude with file uploads is the fastest path. Julius is a niche pick given how tight its free plan is.
 </div>
 </div>
 
 <!-- 7. PRESENTATIONS -->
 
-<h2 class="cat-heading" id="presentations"><span class="cat-num">7.</span> Presentation / Slides</h2>
+<h2 class="cat-heading" id="presentations"><span class="cat-num">7.</span> Presentations / Slides</h2>
 <div class="category-block">
-
 <div class="top-pick">
   <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://gamma.app" target="_blank">Gamma</a> <span class="price-tag free">FREE: 400 AI credits (one-time)</span></div>
+  <div class="tool-name"><a href="https://gamma.app/" target="_blank" rel="noopener noreferrer">Gamma</a> <span class="price-tag free">400 one-time credits</span></div>
 </div>
-
-<p><strong>What it does:</strong> AI-powered presentation, document, and website builder. Describe your topic and Gamma generates a full deck with content, layout, and visuals. Exports to PowerPoint, PDF, PNG, and Google Slides. Real-time collaboration included.</p>
-
-<p><strong>Free tier:</strong> 400 one-time AI credits, roughly 10 full presentations, and up to 10 cards per generation. Credits do not refresh. Gamma branding appears on free presentations.</p>
-
-<p><strong>Limitations:</strong> The one-time credit grant is the real constraint; once it is spent, it is spent. <span class="changed">Changed</span> Paid plans are now Plus at $9/seat/mo (1,000 monthly credits) and Pro at $18/seat/mo (4,000 monthly credits). No student discount.</p>
-
-<p class="no-cc">No credit card required.</p>
-
+<p>Start with your own outline and ask for one claim per slide. The <a href="https://gamma.app/pricing" target="_blank" rel="noopener noreferrer">free plan</a> can make up to 10 slides per prompt and export to PowerPoint, PDF, PNG or Google Slides. Free decks carry Gamma branding.</p>
+<p><a href="https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma" target="_blank" rel="noopener noreferrer">Free credits</a> don’t refresh. AI edits and images use credits too. Agree on the outline with your group before generating the deck.</p>
 <div class="alt-tool">
 <h3>Alternatives</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://www.beautiful.ai" target="_blank">Beautiful.ai</a></strong> <span class="price-tag edu">FREE for 1 year (students with .edu email)</span> - AI presentation maker with smart templates that auto-adjust layouts. Students with a verified .edu address still get a full year of Pro free at <a href="https://www.beautiful.ai/education" target="_blank">beautiful.ai/education</a>, for new student subscribers, valid 12 months from activation. Produces polished, professional decks. Great for business students.</li>
-  <li><strong>Google Slides + Gemini</strong> <span class="price-tag free">FREE (basic)</span> / <span class="price-tag paid">AI features need AI Pro</span> - Google Slides is free for all SCU students and remains the default for collaborative class projects. The Gemini features that auto-generate presentations and suggest layouts require Google AI Pro, which the SCU plan does not include. <span data-offer-expires="2026-12-31">The student offer above covers it on a personal account.</span></li>
-  <li><strong><a class="tool-link" href="https://claude.ai" target="_blank">Claude</a> + slide skills, or Claude Design</strong> <span class="price-tag free">FREE tier</span> / <span class="price-tag paid">Pro for Design</span> - Claude can generate polished, animation-rich HTML presentations using community-built skills such as <a class="tool-link" href="https://github.com/ZaraZhang-SCU/frontend-slides" target="_blank">Zara Zhang's frontend-slides skill</a>. Results are genuinely good: smooth transitions, custom layouts, responsive design, all from a description. Claude Design on Pro does the same thing with a visual editor and exports straight to PPTX. Worth trying if you already use Claude.</li>
+  <li><strong><a href="https://www.beautiful.ai/education" target="_blank" rel="noopener noreferrer">Beautiful.ai</a></strong> offers Pro for 12 months from activation to new student subscribers with a verified .edu address. Try it if you have several presentations this year.</li>
+  <li><strong><a href="https://slides.google.com/" target="_blank" rel="noopener noreferrer">Google Slides</a></strong> works well for group edits with your SCU account. You can draft an outline in Gemini even if your Slides account lacks the Gemini side panel.</li>
+  <li><strong><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude Design and Slides</a></strong> are included on Free. For a deck that runs in a browser, try Zara Zhang’s <a href="https://github.com/zarazhangrui/frontend-slides" target="_blank" rel="noopener noreferrer">Frontend Slides skill</a> with a coding agent.</li>
 </ul>
 </div>
-
-<div class="note">
-<strong>Recommendation:</strong> Gamma is the fastest way to generate a complete deck for free, but treat its 400 credits as a limited resource. Beautiful.ai's free student year is the best sustained free option and is excellent for polished professional decks. Google Slides remains the default for group projects. For full control over content and design, Claude with slide skills produces impressive results.
-</div>
+<div class="note"><strong>From AI Kitchen</strong> &middot; Try the template and revision exercises in <a href="slide-recipes.html">Slide Deck Recipes</a>. Open your exported deck on the presentation computer to check fonts and layout.</div>
 </div>
 
 <!-- 8. NO-CODE APP BUILDING -->
 
 <h2 class="cat-heading" id="nocode"><span class="cat-num">8.</span> No-Code App Building</h2>
 <div class="category-block">
-
 <div class="top-pick">
   <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://bolt.new" target="_blank">Bolt.new</a> <span class="price-tag free">FREE: 1M tokens/month</span></div>
+  <div class="tool-name"><a href="https://bolt.new/" target="_blank" rel="noopener noreferrer">Bolt.new</a> <span class="price-tag free">1 million tokens/month</span></div>
 </div>
-
-<p><strong>What it does:</strong> AI-powered app builder. Describe what you want in plain language and Bolt generates a full-stack web application, deploys it, and lets you iterate by conversation. Databases, hosting, and deployment are handled for you.</p>
-
-<p><strong>Free tier:</strong> 1 million tokens per month with a 300,000 token daily cap. Includes public and private projects, website hosting, unlimited databases, and up to 333,000 web requests. This tier is unchanged since our last update, which is unusual in this category.</p>
-
-<p><strong>Limitations:</strong> Bolt branding on deployed sites, no custom domains, 10 MB file upload limit. Fine for learning and prototyping, not for production. <span class="changed">Changed</span> Pro is now $25/mo.</p>
-
-<p class="no-cc">No credit card required.</p>
-
+<p>Describe one small app you could test with a friend. Try a campus event finder with three fictional events, a date filter and a clear message when nothing matches. Test the filter before adding a map or sign-in.</p>
+<p><a href="https://bolt.new/pricing" target="_blank" rel="noopener noreferrer">Bolt Free</a> includes hosting and limits use to 300,000 tokens a day within the monthly allowance. Reading project files and writing code both use tokens, so a short request can still use a large share of your balance.</p>
 <div class="alt-tool">
 <h3>Alternatives</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://lovable.dev" target="_blank">Lovable</a></strong> <span class="price-tag edu">Student discount available</span> - AI app builder focused on polished, production-ready output. <span class="changed">Changed</span> The free plan is now 5 build credits per day, capped at 30 per month, plus 20 monthly Cloud credits. Students with a valid university email can claim a discount at <a href="https://lovable.dev/students" target="_blank">lovable.dev/students</a> while signed in. Best if you want to ship a genuinely polished MVP.</li>
-  <li><strong><a class="tool-link" href="https://v0.app" target="_blank">v0 by Vercel</a></strong> <span class="price-tag free">FREE: $5 monthly credits</span> - AI UI component generator from Vercel. Generates React and Next.js components from descriptions, with Design Mode for visual editing, GitHub sync, and one-click Vercel deploys. <span class="changed">Changed</span> The free plan is $5 in monthly credits with a 7 message per day limit, and the product now lives at v0.app. Best for frontend work rather than full apps. Ideal for CS students building React projects.</li>
-  <li><strong><a class="tool-link" href="https://replit.com" target="_blank">Replit</a></strong> <span class="price-tag free">FREE Starter tier</span> - Browser-based IDE with an AI agent. The free Starter plan includes daily agent credits, a built-in database, and one published project. Nothing to install. Great for quick prototyping, classroom demos, and beginners. Core is $17/mo billed annually, or $20/mo monthly.</li>
+  <li><strong><a href="https://lovable.dev/students" target="_blank" rel="noopener noreferrer">Lovable</a></strong> offers eligible students age 18+ half off the monthly 100-credit Pro plan for up to a year. Verify with your school email from the Free plan. Check when full pricing resumes.</li>
+  <li><strong><a href="https://v0.app/" target="_blank" rel="noopener noreferrer">v0 by Vercel</a></strong> is a good fit for a React interface. Check <a href="https://v0.app/students" target="_blank" rel="noopener noreferrer">school eligibility</a> for a complimentary year. Check whether SCU appears before counting on the offer.</li>
+  <li><strong><a href="https://docs.replit.com/billing/plans/starter-plan" target="_blank" rel="noopener noreferrer">Replit</a></strong> runs a coding environment in the browser. Starter closed to new users in November 2026. Eligible new users may see a three-day Core trial. Check the renewal terms before starting.</li>
 </ul>
 </div>
-
-<div class="note">
-<strong>Recommendation:</strong> Bolt.new still has the most generous free tier for full-stack app building, and non-CS students can get a working web app out of it from a description alone. Lovable is the strongest second choice for polished output. v0 suits CS students who want AI-generated React components. Replit is ideal for beginners who want zero setup.
-</div>
+<div class="note"><strong>Before sharing a link</strong>, open it in a private window. Check what a visitor can see and change. Use sample data until you understand who can read the records.</div>
 </div>
 
 <!-- 9. VIDEO / ANIMATION -->
 
 <h2 class="cat-heading" id="video"><span class="cat-num">9.</span> Video / Animation</h2>
-<div class="category-block pending-category">
-<div class="pending-banner">Pending review: recommendations in this category have not been fully vetted. Want to help? Let us know.</div>
-
+<div class="category-block">
 <div class="top-pick">
-  <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://www.capcut.com" target="_blank">CapCut</a> <span class="price-tag free">FREE for core editing</span></div>
+  <div class="label">For editing your own clips</div>
+  <div class="tool-name"><a href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">CapCut</a> <span class="price-tag free">Free basic editing</span></div>
 </div>
-
-<p><strong>What it does:</strong> Full video editor for desktop, web, and mobile with built-in AI: auto captions in 130+ languages, AI avatars, text-to-speech, background removal, and trending templates. Optimized for short-form content.</p>
-
-<p><strong>Free tier:</strong> Core editing is free, including auto captions and 1080p export. A plain manual export carries no watermark, though AI-template exports do. <span class="changed">Changed</span> AI is now metered on the free plan at roughly 5 auto-edits and 3 custom effects per month, which is a real tightening.</p>
-
-<p><strong>Limitations:</strong> Export capped at 1080p. Advanced AI tools (camera tracking, vocal isolation, speaker identification) are paid. <span class="changed">Changed</span> Pricing has moved up: Standard is $9.99/mo and removes watermarks, and Pro is $19.99/mo ($179.99/yr) for 4K export and the full AI toolkit.</p>
-
-<p class="no-cc">No credit card required.</p>
-
+<p>Cut a short interview or demo, add captions and check names by ear. Export ten seconds with your chosen effects and resolution first. Some templates, AI features and export settings can <a href="https://www.capcut.com/help/why-prompted-to-purchase-capcut-pro" target="_blank" rel="noopener noreferrer">trigger a Pro upgrade</a>, even if you could preview them in the editor.</p>
 <div class="alt-tool">
-<h3>Alternatives</h3>
+<h3>For generating clips</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://runwayml.com" target="_blank">Runway</a></strong> <span class="price-tag edu">25% student discount</span> - The leading AI video generation platform: video from text, images, or video input. The free plan gives a one-time 125 credits for testing, at 720p with a watermark. <span class="changed">Changed</span> The student and educator discount is now 25%, verified through SheerID at <a href="https://runwayml.com/educators" target="_blank">runwayml.com/educators</a>, and is limited to college and graduate students. Classroom licensing for groups of 3 or more is discounted separately. Best for AI-generated clips rather than traditional editing.</li>
-  <li><strong><a class="tool-link" href="https://pika.art" target="_blank">Pika</a></strong> <span class="price-tag free">FREE: 80 credits/month</span> - AI video generation from text and images. The free plan gives 80 monthly credits, enough for roughly 2 clips at 480p, with a watermark and no commercial use. Standard is $8/mo for 700 credits. Good for quick creative experiments. No student discount.</li>
+  <li><strong><a href="https://runway.com/pricing" target="_blank" rel="noopener noreferrer">Runway</a></strong> includes 125 one-time credits to try generation. The cost of a clip depends on its length and model. <a href="https://runway.com/educators" target="_blank" rel="noopener noreferrer">Verified students and educators</a> get 25% off paid plans through SheerID.</li>
+  <li><strong><a href="https://pika.art/pricing" target="_blank" rel="noopener noreferrer">Pika</a></strong> lists zero monthly credits on Free. Generating clips requires credits, which it sells in packs. Free excludes a commercial license.</li>
 </ul>
 </div>
-
-<div class="note">
-<strong>Recommendation:</strong> CapCut is still the best all-around free video editor for social content, presentations, and class projects, though its free AI allowance is now thin enough that you should plan around it. Use Runway when you need AI-generated clips. Pika is worth exploring for quick experiments.
-</div>
+<div class="note"><strong>From AI Kitchen</strong> &middot; Explore how to move from a chart to a narrated clip in <a href="data-to-chart-and-narrated-video.html">Aria Shi’s AdaL workshop</a>. See the <a href="#adal">AdaL offer details</a> before signing up.</div>
 </div>
 
 <!-- 10. AUDIO / MUSIC -->
 
 <h2 class="cat-heading" id="audio"><span class="cat-num">10.</span> Audio / Music</h2>
-<div class="category-block pending-category">
-<div class="pending-banner">Pending review: recommendations in this category have not been fully vetted. Want to help? Let us know.</div>
-
+<div class="category-block">
 <div class="top-pick">
-  <div class="label">Top Pick</div>
-  <div class="tool-name"><a href="https://suno.com" target="_blank">Suno</a> <span class="price-tag free">FREE: 50 credits/day (~10 songs)</span></div>
+  <div class="label">For music sketches</div>
+  <div class="tool-name"><a href="https://suno.com/" target="_blank" rel="noopener noreferrer">Suno</a> <span class="price-tag free">50 daily credits</span></div>
 </div>
-
-<p><strong>What it does:</strong> Generate full songs, including vocals, instruments, and lyrics, from a text prompt. Supports many genres and produces multi-minute tracks with coherent verse and chorus structure.</p>
-
-<p><strong>Free tier:</strong> 50 credits renewing daily, about 10 songs per day, on the v4.5-all model. Credits do not roll over.</p>
-
-<p><strong>Limitations:</strong> <span class="changed">Changed</span> <span class="cc-req">Starting September 3, 2026, the free plan includes no monthly song downloads.</span> Suno's pricing page lists this as an upcoming change. After it takes effect you can still generate and play tracks in the app but not export them, which will rule the free tier out for coursework that requires a submitted audio file. Check before you rely on it. Free output also cannot be used commercially, and the newest v5.5 model is paid-only. Pro is $8/mo (2,500 credits, 20 downloads/mo, commercial rights) and Premier is $24/mo. No student discount.</p>
-
+<p>Describe the mood, tempo and instruments for an original song, then compare two versions. The <a href="https://suno.com/pricing" target="_blank" rel="noopener noreferrer">free plan</a> covers listening and experimenting in the app. <strong>It includes no monthly song downloads or commercial rights.</strong> If you need to turn in an audio file, check that you can export it before starting.</p>
 <div class="alt-tool">
-<h3>Alternatives</h3>
+<h3>For narration and studying</h3>
 <ul>
-  <li><strong><a class="tool-link" href="https://elevenlabs.io" target="_blank">ElevenLabs</a></strong> <span class="price-tag edu">1 year of ElevenReader Ultra free with .edu</span> - The leading AI voice platform for text-to-speech, voice cloning, and dubbing. Free plan: 10,000 credits per month, roughly 10 minutes of audio. <span class="changed">Changed</span> Students and educators at verified academic institutions get 1 year of ElevenReader Ultra free by signing up with a .edu address; see <a href="https://elevenlabs.io/students" target="_blank">elevenlabs.io/students</a>. The separate AI Student Pack bundle runs in volumes that close quickly, so treat it as a lottery rather than a plan. Best for voiceovers, narration, and podcasts rather than music.</li>
-  <li><strong><a class="tool-link" href="https://notebooklm.google" target="_blank">Gemini Notebook Audio Overviews</a></strong> <span class="price-tag free">FREE through SCU</span> - Gemini Notebook generates podcast-style audio discussions of your uploaded sources, plus video overviews. Not a music tool, but excellent for turning course readings into something you can listen to on a walk. 3 audio and 3 video overviews per day on the free tier. A genuinely underused study tool.</li>
+  <li><strong><a href="https://elevenlabs.io/pricing" target="_blank" rel="noopener noreferrer">ElevenLabs</a></strong> can narrate a script you write. Free includes 10,000 credits each month. The <a href="https://elevenlabs.io/students" target="_blank" rel="noopener noreferrer">student offers</a> cover three months of Creator for production and a separate year of ElevenReader Ultra for listening to texts with an eligible academic email.</li>
+  <li><strong><a href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer">Gemini Notebook Audio Overviews</a></strong> turn your sources into a conversation you can listen to with your SCU account. After listening, see if you can explain the main disagreement between two readings and check it against the texts.</li>
 </ul>
 </div>
-
-<div class="note">
-<strong>Recommendation:</strong> Suno is still the best free option for generating AI music, but the loss of free downloads is a serious constraint; check whether your assignment needs an exportable file before relying on it. ElevenLabs fills the voice and narration niche and its .edu offer is worth claiming. Gemini Notebook Audio Overviews remain a hidden gem for studying, and they are free through SCU.
-</div>
+<div class="note"><strong>For a narrated assignment</strong>, record one sentence in your own voice first. Check that the file opens in the format your instructor wants. Get permission before using anyone else’s voice.</div>
 </div>
 
 <!-- WHAT CHANGED -->
 
-<h2 class="standalone-heading" id="what-changed">What Changed Since April 2026</h2>
-<div class="standalone-block" style="border-top:none; border-radius: 0 0 var(--radius-sm) var(--radius-sm);">
-<p>The short version for anyone who read the previous edition of this guide. Items marked <span class="changed">Changed</span> above correspond to these.</p>
+<h2 class="standalone-heading" id="what-changed">What Changed in This Update</h2>
+<div class="standalone-block">
 <ul>
-  <li><strong>Cursor's free student year is gone.</strong> Discontinued for new sign-ups on June 25, 2026. It was our top code pick; it is not anymore.</li>
-  <li><strong>Claude Code now requires Claude Pro.</strong> It is no longer available on the free tier.</li>
-  <li><strong>GitHub Copilot Student sign-ups reopened</strong> on June 16, 2026 after the April pause, so the free Student plan is available again. Auto is now the only model selection on Free and Student plans, and all plans moved to usage-based billing.</li>
-  <li><strong>Google is giving U.S. college students a free year of AI Pro</strong> (announced August 19, 2026, redeem by December 31, 2026). It must go on a personal Google account, not your SCU account.</li>
-  <li><strong>Gemini CLI was retired</strong> on June 18, 2026 and folded into Antigravity CLI.</li>
-  <li><strong>Suno's free plan loses song downloads</strong> starting September 3, 2026.</li>
-  <li><strong>NotebookLM is now Gemini Notebook.</strong> Same tool, new name, still free through SCU.</li>
-  <li><strong>ChatGPT shipped a unified free desktop app</strong> in July 2026 bundling Chat, Work, and Codex.</li>
-  <li><strong>Perplexity's free student year ended</strong> in January 2026; a discounted Education Pro tier is what remains.</li>
-  <li><strong>Price moves:</strong> Gamma Plus to $9/mo, Bolt Pro to $25/mo, CapCut Pro to $19.99/mo, Suno Pro down to $8/mo, Runway's student discount up to 25%.</li>
+  <li><a href="#campus-access">Campus access</a> now distinguishes tools everyone can use from licenses that require a department request. We also corrected the guidance on <a href="#research">Deep Research</a>.</li>
+  <li><strong>ChatGPT Plus verification closed October 31.</strong> If SheerID verified you by then, <a href="https://help.openai.com/en/articles/20001493-chatgpt-back-to-school-offer-for-students" target="_blank" rel="noopener noreferrer">OpenAI says you can finish claiming</a> on the same account. The four-month offer renews at $20/month. If you cancel, you keep access through that billing period and lose any remaining promotional months. <a href="#student-offers">Codex credits</a> are a separate offer.</li>
+  <li><a href="#presentations">Claude Design and Slides</a> are available on Free. <a href="#agentic">Cursor is now Grok Build</a>, and <a href="#nocode">Replit Starter</a> is closed to new signups.</li>
+  <li>Before a media assignment, check <a href="#video">video credits and export settings</a> and <a href="#audio">song download limits</a>. A preview can be free even when the final file costs money.</li>
 </ul>
 </div>
 
 <!-- IMPORTANT NOTES -->
 
-<h2 class="standalone-heading" id="notes">Important Notes</h2>
-<div class="standalone-block" style="border-top:none; border-radius: 0 0 var(--radius-sm) var(--radius-sm);">
-<ul style="margin:0; padding-left:20px;">
-  <li style="margin-bottom:6px;"><strong>Data privacy:</strong> Only Gemini and Gemini Notebook accessed through your SCU account are covered by the campus agreement with Google. Everything else on this page is a consumer service under its own terms. SCU guidance is that you should not enter internal, sensitive, or restricted university data into any generative AI tool or service, and that entering data into a public AI tool should be treated like posting it publicly.</li>
-  <li style="margin-bottom:6px;"><strong>Harnesses touch your files.</strong> Agentic tools run commands and edit files on your machine. Scope them to a project folder, keep your work in version control, and read changes before committing them.</li>
-  <li style="margin-bottom:6px;"><strong>Free subscriptions that auto-renew:</strong> check the terms of each student offer and set a reminder before your own free period ends. <span data-offer-expires="2026-10-31">ChatGPT's four-month offer renews at $20/month; canceling early forfeits later free months.</span> <span data-offer-expires="2026-12-31">Google AI Pro's year renews at $19.99/month unless canceled.</span></li>
-  <li style="margin-bottom:6px;"><strong>AI output quality:</strong> free tiers often route to older or lighter models. If output seems weak, that may be a tier limitation rather than a tool limitation.</li>
-  <li style="margin-bottom:6px;"><strong>Academic integrity:</strong> there is no blanket campus policy on AI use in coursework. Check your syllabus and ask your instructor before using these tools on an assignment, and cite appropriately.</li>
-  <li style="margin-bottom:6px;"><strong>Pricing changes fast.</strong> Roughly a third of the entries on this page changed between April and September 2026. Verify current pricing at each tool's own site before committing money.</li>
-  <li style="margin-bottom:0;"><strong>How we checked this.</strong> The five student opportunities at the top were checked against official offer and documentation pages on October 2, 2026. The broader guide and SCU access information were checked September 1, 2026. A few smaller tools (Gamma, CapCut, Pika, Julius, Canva, Midjourney, ElevenLabs) block automated access to their pricing pages, so those figures come from recent secondary reporting and should be treated as approximate. Tell us when we get something wrong.</li>
+<h2 class="standalone-heading" id="notes">Coursework, Privacy &amp; Pricing</h2>
+<div class="standalone-block">
+<ul>
+  <li><strong>Check the assignment.</strong> AI rules vary by course. Read the syllabus, ask your instructor when you’re unsure, and explain or cite your use as required.</li>
+  <li><strong>Protect university data.</strong> Under <a href="https://www.scu.edu/ai-resources/guidelines/santa-clara-university-ai-guidelines/" target="_blank" rel="noopener noreferrer">SCU’s AI guidelines</a>, only public university information (Level Three) belongs in public AI tools. Level One or Two data requires SCU approval for that tool and use. If in doubt, use fictional data or ask the <a href="mailto:techdesk@scu.edu">Tech Desk</a>.</li>
+  <li><strong>Check which account is active.</strong> <a href="https://support.google.com/gemini/answer/14620100?co=DASHER._Family%3DEducation&amp;hl=en" target="_blank" rel="noopener noreferrer">Google’s school account protections</a> cover chats and uploads in Gemini, including protection from human review and use for model improvement. A personal student subscription has its own terms.</li>
+  <li><strong>Ask before taking AI notes.</strong> Use an SCU-approved meeting tool such as Zoom AI Companion. Explain what it will capture and get everyone’s consent at the start. Keep it off for confidential discussions.</li>
+  <li><strong>Check the final price.</strong> Prices here are in U.S. dollars. Confirm your eligibility, included usage, export rights and renewal date with the provider. A monthly price on an annual plan can mean a full year’s payment up front.</li>
 </ul>
 </div>
 
 <div class="tools-footer-note">
-  AI Kitchen Tools Guide, Santa Clara University. Student offers checked October 2, 2026; broader guide updated September 1, 2026. Pricing, plan terms, and university access can change. Corrections welcome at <a href="mailto:klukoff@scu.edu">klukoff@scu.edu</a>.
+  AI Kitchen &middot; Santa Clara University. We checked SCU guidance and providers’ published terms on December 30, 2026. These picks are starting points for class projects. Features and offers can vary by account. Send corrections to <a href="mailto:klukoff@scu.edu">klukoff@scu.edu</a>.
 </div>
 
     </div>
   </section>
-
 
   </main>
 
