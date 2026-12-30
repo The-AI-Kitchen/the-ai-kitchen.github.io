@@ -86,13 +86,58 @@
       box-shadow: var(--shadow-soft);
     }
 
+    /* Local product marks sit beside the tool names. */
+    .tool-logo {
+      flex: none;
+      object-fit: contain;
+      aspect-ratio: 1;
+    }
+
+    .offer-meta, .offer-logos {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .offer-meta {
+      justify-content: space-between;
+      width: 100%;
+      margin-bottom: 12px;
+    }
+
+    .offer-meta .session-tools-label { margin: 0; }
+    .student-offers .session-tools-option h3 { text-wrap: balance; }
+
+    .offer-logos .tool-logo, .top-pick > .tool-logo {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 0 0 1px #173e2c12;
+      padding: 6px;
+    }
+
+    .offer-logos { gap: 4px; }
+    .offer-logos .tool-logo { border-radius: 10px; padding: 5px; }
+    .offer-logos .tool-logo[src$="codex.webp"] { padding: 0; }
+
+    .student-offers .student-offers-more ul { padding: 0; list-style: none; }
+    .student-offers-more li { position: relative; padding-left: 36px; }
+    .student-offers-more .tool-logo { position: absolute; left: 0; top: 2px; }
+
     /* Top pick callout */
     .top-pick {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      column-gap: 14px;
       background: var(--mint-light);
       border-left: 4px solid var(--mint);
       padding: 12px 16px;
       margin-bottom: 16px;
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    .top-pick > .tool-logo {
+      grid-row: 1 / 3;
+      align-self: center;
     }
 
     .top-pick .label {
@@ -168,6 +213,16 @@
     }
 
     /* Summary table */
+    .summary .tool-link {
+      display: inline-flex;
+      gap: 9px;
+      align-items: center;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .summary .tool-link + .tool-link { margin-top: 6px; }
+    .summary .tool-pair { display: flex; flex-direction: column; align-items: flex-start; }
     table.summary { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
     table.summary thead th { background: var(--cta-bg); color: white; padding: 8px 10px; text-align: left; font-weight: 600; }
     table.summary tbody :is(th, td) { text-align: left; font-weight: 400; background: transparent; color: var(--text-primary); padding: 8px 10px; border-bottom: 1px solid var(--bg-alt); vertical-align: top; }
@@ -319,6 +374,10 @@
     table.summary tbody th a { text-underline-offset: 3px; }
     #adal, #campus-access, #renewals { scroll-margin-top: 32px; }
 
+    @media (min-width: 641px) {
+      table.summary tbody td:first-of-type { min-width: 9.25rem; }
+    }
+
     @media (max-width: 760px) {
       .tools-container { padding-inline: 0; }
       .site-page main .page-heading-peek { flex-wrap: nowrap; gap: 6px; }
@@ -328,12 +387,20 @@
 
     @media (max-width: 640px) {
       .site-page main .table-wrap { padding-inline: 12px; }
+      .summary .tool-link { gap: 6px; max-width: 100%; text-align: right; }
+      .summary .tool-pair { align-items: flex-end; }
+      .summary .tool-logo { width: 20px; height: 20px; }
+      .site-page main .top-pick { padding: 12px; column-gap: 10px; }
+      .top-pick > .tool-logo { align-self: start; width: 38px; height: 38px; }
+      .offer-logos .tool-logo { width: 32px; height: 32px; }
+      .student-offers-more li { padding-left: 30px; }
+      .student-offers-more .tool-logo { width: 21px; height: 21px; top: 4px; }
       .site-page .tools-container table.summary { font-size: 1rem; margin-bottom: 0; }
       table.summary, table.summary tbody { display: block; }
       table.summary thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
       table.summary tbody tr {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: minmax(0, 1fr) auto;
         gap: 5px 10px;
         padding: 14px 10px;
       }
@@ -346,6 +413,8 @@
     }
 
     @media (max-width: 370px) {
+      .summary .tool-link { text-align: left; }
+      .summary .tool-pair { align-items: flex-start; }
       table.summary tbody tr { grid-template-columns: 1fr; }
       table.summary tbody tr td:first-of-type { text-align: left; }
     }
@@ -399,14 +468,20 @@
   <p class="session-tools-intro">Studying for a midterm? Sign in with your SCU account. Building an app? Your student email can also unlock tools for a personal project.</p>
   <div class="session-tools-options">
     <div class="session-tools-option student-offer-featured">
-      <span class="session-tools-label session-tools-label--recommended">Included with SCU</span>
+      <div class="offer-meta">
+        <span class="session-tools-label session-tools-label--recommended">Included with SCU</span>
+        <span class="offer-logos"><img class="tool-logo" src="assets/tool-logos/gemini.png" width="38" height="38" alt=""><img class="tool-logo" src="assets/tool-logos/gemini-notebook.svg" width="38" height="38" alt=""></span>
+      </div>
       <h3>Study with Gemini and Gemini Notebook</h3>
       <p>Ask <a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Gemini</a> to explain a concept. For questions about a specific reading, open <a href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer">Gemini Notebook</a> (formerly NotebookLM) and follow each citation back to the text.</p>
       <p>Use your SCU Google account for both. SCU also includes Zoom AI Companion for meeting notes. Get everyone’s consent first.</p>
       <a href="https://www.scu.edu/ai-resources/ai-tools/" target="_blank" rel="noopener noreferrer">See SCU’s approved tools &rarr;</a>
     </div>
     <div class="session-tools-option">
-      <span class="session-tools-label">For building and coding</span>
+      <div class="offer-meta">
+        <span class="session-tools-label">For building and coding</span>
+        <span class="offer-logos"><img class="tool-logo" src="assets/tool-logos/codex.webp" width="38" height="38" alt=""></span>
+      </div>
       <h3>$100 in Codex credits</h3>
       <p>Current students at a degree-granting university in the U.S. or Canada who live in either country can verify with a university email. A personal ChatGPT Free account works.</p>
       <p>You can claim this once. Credits cover extra Codex usage and expire 12 months after you receive them. API charges and subscription fees are separate.</p>
@@ -415,12 +490,12 @@
   </div>
   <div class="student-offers-more">
     <h3>More student offers</h3>
-    <ul>
-      <li data-offer-expires="2026-12-31"><strong><a href="https://gemini.google/us/students/" target="_blank" rel="noopener noreferrer">Google AI Pro</a> &middot; Claim by December 31, 2026.</strong> Eligible U.S. college students age 18+ can get 12 months free. Sign in with a personal Google account and <a href="https://support.google.com/googleone/answer/17422238?hl=en" target="_blank" rel="noopener noreferrer">verify through SheerID</a>. A payment method is required. It renews at $19.99/month unless you cancel.</li>
-      <li><strong><a href="https://www.figma.com/education/" target="_blank" rel="noopener noreferrer">Figma for Education</a></strong> gives verified college students free access to Professional features for design and prototyping. Reverify each year.</li>
-      <li><strong><a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students" target="_blank" rel="noopener noreferrer">GitHub Copilot Student</a></strong> is free once you verify through GitHub Education. You can activate it from your education benefits page.</li>
-      <li><strong><a href="https://www.beautiful.ai/education" target="_blank" rel="noopener noreferrer">Beautiful.ai</a></strong> offers a year of Pro to new student subscribers with a verified .edu email. Use the student offer on the education page.</li>
-      <li><strong><a href="https://elevenlabs.io/students" target="_blank" rel="noopener noreferrer">ElevenLabs</a></strong> offers verified students three months of Creator for audio projects. A separate offer gives eligible students a year of ElevenReader Ultra for listening to documents.</li>
+    <ul role="list">
+      <li data-offer-expires="2026-12-31"><img class="tool-logo" src="assets/tool-logos/gemini.png" width="24" height="24" alt=""><strong><a href="https://gemini.google/us/students/" target="_blank" rel="noopener noreferrer">Google AI Pro</a> &middot; Claim by December 31, 2026.</strong> Eligible U.S. college students age 18+ can get 12 months free. You may qualify again if your 2025 trial has expired. Sign in with a personal Google account and <a href="https://support.google.com/googleone/answer/17422238?hl=en" target="_blank" rel="noopener noreferrer">verify through SheerID</a>. A payment method is required. It renews at $19.99/month unless you cancel.</li>
+      <li><img class="tool-logo" src="assets/tool-logos/figma.svg" width="24" height="24" alt=""><strong><a href="https://www.figma.com/education/" target="_blank" rel="noopener noreferrer">Figma for Education</a></strong> gives verified college students free access to Professional features for design and prototyping. Reverify each year.</li>
+      <li><img class="tool-logo" src="assets/tool-logos/copilot.svg" width="24" height="24" alt=""><strong><a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students" target="_blank" rel="noopener noreferrer">GitHub Copilot Student</a></strong> is free once you verify through GitHub Education. You can activate it from your education benefits page.</li>
+      <li><img class="tool-logo" src="assets/tool-logos/beautiful-ai.png" width="24" height="24" alt=""><strong><a href="https://www.beautiful.ai/education" target="_blank" rel="noopener noreferrer">Beautiful.ai</a></strong> offers a year of Pro to new student subscribers with a verified .edu email. Use the student offer on the education page.</li>
+      <li><img class="tool-logo" src="assets/tool-logos/elevenlabs.svg" width="24" height="24" alt=""><strong><a href="https://elevenlabs.io/students" target="_blank" rel="noopener noreferrer">ElevenLabs</a></strong> offers verified students three months of Creator for audio projects. A separate offer gives eligible students a year of ElevenReader Ultra for listening to documents.</li>
     </ul>
   </div>
   <p class="session-tools-checked">Check the amount due today, the renewal price and the billing date before you sign up. Set a reminder before a free period ends. Already signed up? <a href="#renewals">Check your renewal terms</a>.</p>
@@ -442,52 +517,52 @@
 <tbody>
 <tr>
   <th scope="row"><a href="#general-ai">General AI chat</a></th>
-  <td><a class="tool-link" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Gemini</a></td>
+  <td><a class="tool-link" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/gemini.png" width="24" height="24" alt=""><span>Gemini</span></a></td>
   <td>Practice explaining a concept with your SCU account.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#agentic">Agents &amp; code</a></th>
-  <td><a class="tool-link" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer">Antigravity</a></td>
+  <td><a class="tool-link" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/antigravity.png" width="24" height="24" alt=""><span>Antigravity</span></a></td>
   <td>Build and test a small project for free. Claude Pro is our paid pick for working across files.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#design">Visual design</a></th>
-  <td><a class="tool-link" href="https://www.figma.com/education/" target="_blank" rel="noopener noreferrer">Figma</a></td>
+  <td><a class="tool-link" href="https://www.figma.com/education/" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/figma.svg" width="24" height="24" alt=""><span>Figma</span></a></td>
   <td>Prototype a screen and test it with a classmate.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#image">Images</a></th>
-  <td><a class="tool-link" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Gemini</a></td>
+  <td><a class="tool-link" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/gemini.png" width="24" height="24" alt=""><span>Gemini</span></a></td>
   <td>Sketch a poster or edit an image you own.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#research">Research</a></th>
-  <td><a class="tool-link" href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer">Gemini Notebook</a></td>
+  <td><a class="tool-link" href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/gemini-notebook.svg" width="24" height="24" alt=""><span>Gemini Notebook</span></a></td>
   <td>Compare the evidence in two readings.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#data-science">Data science</a></th>
-  <td><a class="tool-link" href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Google Colab</a></td>
+  <td><a class="tool-link" href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/colab.png" width="24" height="24" alt=""><span>Google Colab</span></a></td>
   <td>Turn a CSV into a chart with Python in your browser.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#presentations">Presentations</a></th>
-  <td><a class="tool-link" href="https://gamma.app/" target="_blank" rel="noopener noreferrer">Gamma</a></td>
+  <td><a class="tool-link" href="https://gamma.app/" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/gamma.svg" width="24" height="24" alt=""><span>Gamma</span></a></td>
   <td>Turn your outline into a short deck, then export it for group edits.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#nocode">No-code apps</a></th>
-  <td><a class="tool-link" href="https://bolt.new/" target="_blank" rel="noopener noreferrer">Bolt.new</a></td>
+  <td><a class="tool-link" href="https://bolt.new/" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/bolt.svg" width="24" height="24" alt=""><span>Bolt.new</span></a></td>
   <td>Build a clickable web app from a description.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#video">Video</a></th>
-  <td><a class="tool-link" href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">CapCut</a></td>
+  <td><a class="tool-link" href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/capcut.ico" width="24" height="24" alt=""><span>CapCut</span></a></td>
   <td>Cut a short clip and test the export before editing the rest.</td>
 </tr>
 <tr>
   <th scope="row"><a href="#audio">Audio &amp; music</a></th>
-  <td><a class="tool-link" href="https://elevenlabs.io/students" target="_blank" rel="noopener noreferrer">ElevenLabs</a> / <a class="tool-link" href="https://suno.com/" target="_blank" rel="noopener noreferrer">Suno</a></td>
+  <td><div class="tool-pair"><a class="tool-link" href="https://elevenlabs.io/students" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/elevenlabs.svg" width="24" height="24" alt=""><span>ElevenLabs</span></a><a class="tool-link" href="https://suno.com/" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="assets/tool-logos/suno.png" width="24" height="24" alt=""><span>Suno</span></a></div></td>
   <td>Narrate a demo or sketch a song. Suno Free has no included song downloads.</td>
 </tr>
 </tbody>
@@ -528,6 +603,7 @@
 <h2 class="cat-heading" id="general-ai"><span class="cat-num">1.</span> General-Purpose AI Assistant (Chat)</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/gemini.png" width="46" height="46" alt="">
   <div class="label">Top Pick</div>
   <div class="tool-name"><a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Google Gemini</a> <span class="price-tag free">Included with SCU</span></div>
 </div>
@@ -548,6 +624,7 @@
 <h2 class="cat-heading" id="agentic"><span class="cat-num">2.</span> AI Agents &amp; Code Generation</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/antigravity.png" width="46" height="46" alt="">
   <div class="label">Free starting point</div>
   <div class="tool-name"><a href="https://antigravity.google/" target="_blank" rel="noopener noreferrer">Google Antigravity</a> <span class="price-tag free">Weekly free allowance</span></div>
 </div>
@@ -555,6 +632,7 @@
 <p>Use a personal Google account for the <a href="https://antigravity.google/pricing/" target="_blank" rel="noopener noreferrer">individual free plan</a>. School accounts depend on <a href="https://antigravity.google/docs/workspace/" target="_blank" rel="noopener noreferrer">administrator settings</a>. A promotional Google AI plan can have different limits from a paid subscription.</p>
 
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/claude.svg" width="46" height="46" alt="">
   <div class="label">Optional paid pick</div>
   <div class="tool-name"><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude Pro</a> <span class="price-tag paid">$20/month or $200/year</span></div>
 </div>
@@ -578,6 +656,7 @@
 <h2 class="cat-heading" id="design"><span class="cat-num">3.</span> Visual Design / UI/UX</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/figma.svg" width="46" height="46" alt="">
   <div class="label">Top Pick</div>
   <div class="tool-name"><a href="https://www.figma.com/education/" target="_blank" rel="noopener noreferrer">Figma for Education</a> <span class="price-tag free">Free for verified students</span></div>
 </div>
@@ -597,6 +676,7 @@
 <h2 class="cat-heading" id="image"><span class="cat-num">4.</span> Image Generation</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/gemini.png" width="46" height="46" alt="">
   <div class="label">Top Pick</div>
   <div class="tool-name"><a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Google Gemini</a> <span class="price-tag free">Included with SCU</span></div>
 </div>
@@ -616,6 +696,7 @@
 <h2 class="cat-heading" id="research"><span class="cat-num">5.</span> Research</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/gemini-notebook.svg" width="46" height="46" alt="">
   <div class="label">Top Pick</div>
   <div class="tool-name"><a href="https://notebook.google.com/" target="_blank" rel="noopener noreferrer">Gemini Notebook</a> (formerly NotebookLM) <span class="price-tag free">Included with SCU</span></div>
 </div>
@@ -637,6 +718,7 @@
 <h2 class="cat-heading" id="data-science"><span class="cat-num">6.</span> Data Science</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/colab.png" width="46" height="46" alt="">
   <div class="label">Top Pick</div>
   <div class="tool-name"><a href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Google Colab</a> <span class="price-tag free">Free tier</span></div>
 </div>
@@ -656,6 +738,7 @@
 <h2 class="cat-heading" id="presentations"><span class="cat-num">7.</span> Presentations / Slides</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/gamma.svg" width="46" height="46" alt="">
   <div class="label">Top Pick</div>
   <div class="tool-name"><a href="https://gamma.app/" target="_blank" rel="noopener noreferrer">Gamma</a> <span class="price-tag free">400 one-time credits</span></div>
 </div>
@@ -677,6 +760,7 @@
 <h2 class="cat-heading" id="nocode"><span class="cat-num">8.</span> No-Code App Building</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/bolt.svg" width="46" height="46" alt="">
   <div class="label">Top Pick</div>
   <div class="tool-name"><a href="https://bolt.new/" target="_blank" rel="noopener noreferrer">Bolt.new</a> <span class="price-tag free">1 million tokens/month</span></div>
 </div>
@@ -698,6 +782,7 @@
 <h2 class="cat-heading" id="video"><span class="cat-num">9.</span> Video / Animation</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/capcut.ico" width="46" height="46" alt="">
   <div class="label">For editing your own clips</div>
   <div class="tool-name"><a href="https://www.capcut.com/" target="_blank" rel="noopener noreferrer">CapCut</a> <span class="price-tag free">Free basic editing</span></div>
 </div>
@@ -717,6 +802,7 @@
 <h2 class="cat-heading" id="audio"><span class="cat-num">10.</span> Audio / Music</h2>
 <div class="category-block">
 <div class="top-pick">
+  <img class="tool-logo" src="assets/tool-logos/suno.png" width="46" height="46" alt="">
   <div class="label">For music sketches</div>
   <div class="tool-name"><a href="https://suno.com/" target="_blank" rel="noopener noreferrer">Suno</a> <span class="price-tag free">50 daily credits</span></div>
 </div>
