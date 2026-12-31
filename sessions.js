@@ -316,8 +316,14 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
   {
     date: '2027-01-15',
     label: 'Jan 15',
-    name: 'Speaker to be announced',
-    tbd: true,
+    name: 'MJ Johns',
+    title: 'Senior UX Researcher, Texas Advanced Computing Center',
+    url: 'https://www.linkedin.com/in/mj-johns',
+    photo: 'speakers/mj-johns.png',
+    initials: 'MJ',
+    topic: 'Find Jobs and Internships with Gemini',
+    description: 'MJ will show how they used Gemini to automate parts of their job search. Try their approach to find openings you might have missed, check the listings, and decide which ones you’d actually apply for.',
+    tools: ['Gemini'],
     note: '1:00\u20133:00 p.m.',
     location: 'Williman Room, Benson Memorial Center'
   },
