@@ -308,7 +308,7 @@ window.AI_KITCHEN_WINTER_SESSIONS = [
     photo: 'speakers/shriya-garg.png',
     topic: 'Creating Your Personal AI Agent',
     subtitle: 'Everyday workflows with Instinct and Muse.',
-    description: 'See how Shriya uses personal AI agents, then try a fictional inbox challenge. Can you catch a scheduling conflict before an agent sends a reply? No sign-up needed. Leave SCU and personal accounts disconnected.',
+    description: 'Shriya says these personal AI agents save her about an hour a day. She’ll show how she uses them. Details about the hands-on activity will follow.',
     topicUrl: 'personal-ai-agent.html',
     initials: 'SG',
     note: '1:00\u20133:00 p.m.',
